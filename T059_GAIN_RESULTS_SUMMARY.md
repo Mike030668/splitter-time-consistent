@@ -16,7 +16,7 @@
 - **Exact Original DS & Executed Code Thresholds (Verified in Closure `STC_T059_GAIN_ADDITIVE_CLOSURE_RECEIPT_20261215.md`, `0` implementation deviations):**
   - `G_FINITE`: FP32 & FP16 all finite (`PASS`)
   - `G_ZERO_REPEAT`: `zero == 0.0` & `repeat == 0.0` (`PASS`)
-  - `G_CROSS_PROMPT_SEPARATION`: **`final cross_cos < 0.70`** (observed **`0.515644`**, margin `-0.184356`; earlier V1 prose/figure `T059-GAIN-F01` misreported `<= 0.85`, corrected in canonical **`T059-GAIN-F01B`**) (`PASS`)
+  - `G_CROSS_PROMPT_SEPARATION`: **`final state cross_cos < 0.70`** (observed **`0.515644`** on final states — plotted in Panel B of canonical **`T059-GAIN-F01B`**, distinct from matched net-displacement cosine `+0.083203` in the inset; earlier V1 prose/figure `T059-GAIN-F01` misreported `<= 0.85`) (`PASS`)
   - `G_DIRECTIONAL_DIVERSITY`: `rank >= 2.0` (`min 3.891061`) & `R <= 0.90` (`max 0.668045`) (`PASS`)
   - `G_NORM_BOUNDED`: **`max_state_norm < 120.0`** strict inequality (observed `46.829372`, margin `-73.170628`) (`PASS`)
   - `G_NONTRIVIAL_AMPLIFICATION`: **`>= 1.35x` on `>= 1` prompt** (observed `1.644325x` max; `2/2` prompts pass `>= 1.35x`) (`PASS`)

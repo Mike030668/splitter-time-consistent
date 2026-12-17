@@ -38,6 +38,7 @@ pip install -e ".[hf]"    # huggingface_hub upload/download utilities
 3. **Quickstart Notebook:** `examples/quickstart_synthetic_cpu.ipynb` executes end-to-end on CPU with zero GPU or network dependency.
 
 ### Conditional GPU / External-Weights Commands (Not Run in CPU CI)
+- **Wrapper vs Frozen Experiment Scripts (`PA-V3-08`):** `src/splitter_tc/train.py` (`run_synthetic_training_smoke`) is a synthetic smoke-testing wrapper (not the full `T053` or `T060-B1` dataset trainer), and `src/splitter_tc/k22_adapter.py` (`Kandinsky22PinnedAdapter.decode_trajectory_to_pngs`) is a decode-only wrapper. Cite and use `frozen_sources/stc_stage_a_t053_full_trainer_core_v2.py` and the frozen runners in `frozen_sources/` for exact Article 3 experimental training and inference protocols.
 - **Kandinsky 2.2 Decoding (`T058`/`T059-GAIN`/`T060-BF-F`/`T061`/`T061-B`):** Requires CUDA GPU (`>=16 GB` VRAM recommended for FP16 768x768), Hugging Face access to `kandinsky-community/kandinsky-2-2-prior` (`9fc51ad5732afc5d031724219d22e6c42179c5a8`) and `kandinsky-community/kandinsky-2-2-decoder` (`9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3`), and pinned configs in `configs/`.
 - **Post-Push Verification:** Fresh network `pip install`, live GitHub Actions CI, and anonymous public `git clone` are pending verification after separately approved public push.
 - **Full `TRAIN364` / `S3P TRAIN` Training (`T053`/`T060-B1`):** Requires CUDA GPU and precomputed CLIP Vision + K22 Prior trajectory shards (see `DATA_AND_WEIGHTS_RIGHTS.md`).

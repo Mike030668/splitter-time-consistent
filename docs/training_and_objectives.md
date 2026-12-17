@@ -37,7 +37,7 @@ Verified directly against frozen executable code in `frozen_sources/stc_stage_a_
 | Arm | Exact Executable Formula | Training Corpus | Empirical Outcome |
 | --- | --- | --- | --- |
 | **Arm A (`SL1`)** | $\mathcal{L}_{\mathrm{SL1}}(\beta=0.05)$ | `TRAIN364` (364 clips) | **Canonical baseline (`u4096`, `seed=42`).** Independent `DEV50` endpoint: `SL1 = 0.334728`, `cos = 0.002188`, `log_norm_err = 1.097041` (`Hold SL1 = 0.318043`). |
-| **Arm B (`+dir/mag`)** | $\mathcal{L}_{\mathrm{SL1}}(\beta=0.05) + 0.25\,\mathcal{L}_{\mathrm{dir}} + 0.10\,\mathcal{L}_{\mathrm{mag}}$ | `TRAIN364` | Reduced `log_norm_err` (`1.097041 -> 0.508321`), but `SL1` worsened (`0.334728 -> 0.355304`), `cos` CI included `0`, and induced recursive angular homogenization (`T059-DIAG`); **0 promotion** over Arm A. |
+| **Arm B (`+dir/mag`)** | $\mathcal{L}_{\mathrm{SL1}}(\beta=0.05) + 0.25\,\mathcal{L}_{\mathrm{dir}} + 0.10\,\mathcal{L}_{\mathrm{mag}}$ | `TRAIN364` | Reduced `log_norm_err` (`1.097041 -> 0.508321`), but `SL1` worsened (`0.334728 -> 0.355304`), `cos` CI included `0`, and was associated in `T053` comparison with recursive angular homogenization (`T059-DIAG`; no causal isolation of individual loss terms); **0 promotion** over Arm A. |
 | **Arm C (`T057-SAD`)** | Auxiliary step-aligned directional variant | `TRAIN364` | **Rejected** (`rank_G = 1.041–1.055`, single-axis collapse); did not advance to `T058-VIS`. |
 
 ---

@@ -69,7 +69,7 @@ splitter-tc rollout --config configs/v3c_rollout_smoke.json
 ### Python API (Standalone `safetensors` Checkpoint Loading)
 ```python
 import torch
-from splitter_tc import SplitterV3cConfig, SplitterV3cModel, rollout_closed_loop
+from splitter_tc import SplitterV3cConfig, SplitterV3cModel, rollout_v3c_n_steps
 
 model = SplitterV3cModel(SplitterV3cConfig()).eval()
 # Or load exported safetensors directory (custom splitter_tc API, not transformers.AutoModel):
@@ -79,9 +79,18 @@ z0 = torch.randn(1, 1280)
 text_h = torch.randn(1, 77, 1280)
 text_mask = torch.ones(1, 77, dtype=torch.bool)
 
-out = rollout_closed_loop(model, z0=z0, text_h=text_h, text_mask=text_mask, n_steps=30, alpha=1.0)
-print(out["trajectory"].shape, out["max_norm"])  # torch.Size([31, 1280])
+out = rollout_v3c_n_steps(
+    model=model,
+    anchor_latent=z0,
+    text_hidden_states=text_h,
+    text_valid_mask=text_mask,
+    n_steps=30,
+    alpha=1.0,
+)
+print(out["trajectory"].shape, out["metrics"]["max_state_norm"])  # (31, 1280)
 ```
+
+> **Wrapper Scope Note:** `src/splitter_tc/train.py` (`run_synthetic_training_smoke`) is a synthetic smoke wrapper and `src/splitter_tc/k22_adapter.py` (`Kandinsky22PinnedAdapter.decode_trajectory_to_pngs`) is a decode-only wrapper; exact frozen Article 3 training and K22 experimental runners reside in `frozen_sources/`.
 
 Interactive CPU-only walkthrough: [`examples/quickstart_synthetic_cpu.ipynb`](examples/quickstart_synthetic_cpu.ipynb).
 
@@ -97,7 +106,7 @@ Full metrics, errata, and scope boundaries are documented in [`docs/evaluation_a
 | **`T056-D1`** | Fixed-state descriptor sensitivity and step-17 eviction control ($\le 1.50\%$ Arm A, $\le 0.55\%$ Arm B); `R1` erratum preserved. | **Accepted with `R1` erratum** |
 | **`T057-SAD`** | Auxiliary directional Arm C variant collapsed (`rank_G = 1.041–1.055`). | **Rejected** |
 | **`T058-VIS`** | `148` logical frame slots (`142` unique states: `121` new PNGs + `2` repeat calls, `21` reused); 7-axis `0–4` arm-blind visual rubric established. | **Bounded visual feasibility** |
-| **`T059-DIAG`** | Diagnosed angular common-mode dominance across prompts/seeds (`T059-DIAG-F01B` companion L2/norm figure accepted). | **Accepted diagnostic** |
+| **`T059-DIAG`** | Diagnosed angular common-mode dominance across prompts/seeds (`T059-DIAG-F01`, `F02`, `F03`); companion figure `T059-DIAG-F01B` plots **mean L2 distance and mean state norm ONLY** (2 panels). | **Accepted diagnostic** |
 | **`T059-GAIN`** | Passed all `6/6` exact DS gates (`cross_cos = 0.5156 < 0.70`, `max_amp = 1.644x >= 1.35x`, `max_norm = 46.83 < 120.0`; `T059-GAIN-F01B` canonical, superseding `F01`). Prompt-specific tradeoff (`phoenix_monet` `#1` at `alpha=2.0`; `dog_grass` `#1` at `alpha=1.0`; `1–5` rubric not comparable to `T058`). | **Prompt-specific tradeoff (`GAIN_BOUNDED_ACCEPTED`)** |
 | **`T060-B1`** | `S3P TRAIN` adaptation (`SL1_BETA=1.0`, not comparable to `T053` `beta=0.05`) on primary recursive endpoint `prefix_warm_k30` (`Probe40` group-macro `SmoothL1`): **`Hold = 0.035077`** vs `Frozen = 0.126308`, `FT = 0.049039–0.050069`, `Scratch = 0.045964–0.051998`. | **Bounded negative (`0/6` beat `Hold`; `FT` vs `Scratch` not established)** |
 | **`T060-BF-F`** | Articulated ballet *battement frappé*: `5/5` applicable CPU screens (`1.6099x`); binding visual reading: increased activity at `alpha=2.0`, lower single-rater coherence/continuity, exact target action not established, morphology disputed. | **Bounded negative / disputed morphology** |
@@ -119,7 +128,7 @@ Full metrics, errata, and scope boundaries are documented in [`docs/evaluation_a
 
 - **Staged Hugging Face Candidates (Namespace `Mike030668`, pending separate per-class Owner release approval):**
   - Model weights candidate (`safetensors` + `config.json` for `frozen_a42` [`TRAIN364`], `ft_42` [`S3P` inheriting `TRAIN364`], `scratch_42` [`S3P`-only], custom `splitter_tc` loader): `Mike030668/splitter-time-consistent` (`v3.0.0`).
-  - Raw 3D synthetic dataset candidate (**actual `320` `TRAIN` MP4 clips + prospective text/typed scene conditions; ZERO model-specific embeddings**, `0` sealed splits): `Mike030668/splitter3d-physics` (`v0.9.2-train-public`).
+  - Raw 3D synthetic dataset candidate (**actual `320` `TRAIN` MP4 clips + prospective text/typed scene conditions + sanitized `TRAIN`-only PyBullet reference generator; ZERO model-specific embeddings**, `0` sealed splits): `https://huggingface.co/datasets/Mike030668/splitter3d-physics` (`v0.9.2-train-public`).
 - **Historical Lineage:** Continues Article 1–2 (`Rotation_T2I_to_T2V` / `DualBranchSpliter`, DataStart talk `https://youtu.be/K_zmw-swod8`) as documented architectural provenance only (not a matched comparative superiority claim) — see [`docs/historical_lineage.md`](docs/historical_lineage.md).
 
 ---
