@@ -1,4 +1,4 @@
-# Splitter Time-Consistent (`splitter-time-consistent` v3.0.0-rc2)
+# Splitter Time-Consistent (`splitter-time-consistent` v3.0.0)
 
 **[Русская версия / Russian README](README_RU.md)** · **[Architecture](docs/architecture.md)** · **[Math & Firewall](docs/math_and_firewall.md)** · **[Training](docs/training_and_objectives.md)** · **[Inference & K22](docs/inference_and_k22.md)** · **[Results (`T053`–`T061-B`)](docs/evaluation_and_results.md)** · **[Reproducibility & MLOps](docs/reproducibility_and_mlops.md)** · **[Historical Lineage](docs/historical_lineage.md)**
 
@@ -73,7 +73,7 @@ from splitter_tc import SplitterV3cConfig, SplitterV3cModel, rollout_v3c_n_steps
 
 model = SplitterV3cModel(SplitterV3cConfig()).eval()
 # Or load exported safetensors directory (custom splitter_tc API, not transformers.AutoModel):
-# model = SplitterV3cModel.from_pretrained("path/to/frozen_a42")
+# model = SplitterV3cModel.from_pretrained("path/to/scratch_42")
 
 z0 = torch.randn(1, 1280)
 text_h = torch.randn(1, 77, 1280)
@@ -124,20 +124,22 @@ Full metrics, errata, and scope boundaries are documented in [`docs/evaluation_a
 
 ---
 
-## 6. Hugging Face Release Candidates & Historical Lineage
+## 6. Hugging Face Releases & Historical Lineage
 
-- **Staged Hugging Face Candidates (Namespace `Mike030668`, pending separate per-class Owner release approval):**
-  - Model weights candidate (`safetensors` + `config.json` for `frozen_a42` [`TRAIN364`], `ft_42` [`S3P` inheriting `TRAIN364`], `scratch_42` [`S3P`-only], custom `splitter_tc` loader): `Mike030668/splitter-time-consistent` (`v3.0.0`).
-  - Raw 3D synthetic dataset candidate (**actual `320` `TRAIN` MP4 clips + prospective text/typed scene conditions + sanitized `TRAIN`-only PyBullet reference generator; ZERO model-specific embeddings**, `0` sealed splits): `https://huggingface.co/datasets/Mike030668/splitter3d-physics` (`v0.9.2-train-public`).
+- **Public Hugging Face Releases (`Mike030668`):**
+  - **Model Checkpoint (`Apache-2.0`):** `https://huggingface.co/Mike030668/splitter-time-consistent` (`v3.0.0`) — publishes the synthetic-only **`scratch_42`** checkpoint (`safetensors` + `config.json`, custom `splitter_tc` loader). Note: `frozen_a42` (`TRAIN364` natural-video lineage) and `ft_42` (initialized from `frozen_a42`) are **not** publicly uploaded pending upstream TGIF redistribution clearance.
+  - **Raw 3D Synthetic Dataset (`CC BY 4.0` data / `MIT` reference generator):** `https://huggingface.co/datasets/Mike030668/splitter3d-physics` (`v0.9.2-train-public`) — publishes **`320` original `TRAIN` MP4 clips** (`64` contrast groups), prospective text/typed scene conditions, and a sanitized `TRAIN`-only PyBullet reference generator (`generator_reference/`, `0` model-specific embeddings, `0` sealed `dev`/`test` splits). *Disclosure:* the included eight-template reference generator is not a certified exact reproduction pipeline for all 320 historical videos.
 - **Historical Lineage:** Continues Article 1–2 (`Rotation_T2I_to_T2V` / `DualBranchSpliter`, DataStart talk `https://youtu.be/K_zmw-swod8`) as documented architectural provenance only (not a matched comparative superiority claim) — see [`docs/historical_lineage.md`](docs/historical_lineage.md).
 
 ---
 
-## 7. Verification, Rights & Citation
+## 7. Verification, Licensing & Citation
 
 ```bash
 python -m compileall -q src tests frozen_sources
 python -m unittest discover -s tests -v
 ```
 
-See [`CITATION.cff`](CITATION.cff), [`LICENSE`](LICENSE) (MIT for original code only), [`DATA_AND_WEIGHTS_RIGHTS.md`](DATA_AND_WEIGHTS_RIGHTS.md), [`THIRD_PARTY_NOTICES_AND_RIGHTS.md`](THIRD_PARTY_NOTICES_AND_RIGHTS.md), and [`SECURITY.md`](SECURITY.md).
+- **Code, Configs, Docs & Diagrams:** [`LICENSE`](LICENSE) (**MIT**)
+- **Curated Demonstration Media (`media/`):** [`media/LICENSE_CC_BY_4_0.md`](media/LICENSE_CC_BY_4_0.md) (**CC BY 4.0**)
+- See also [`CITATION.cff`](CITATION.cff), [`DATA_AND_WEIGHTS_RIGHTS.md`](DATA_AND_WEIGHTS_RIGHTS.md), [`THIRD_PARTY_NOTICES_AND_RIGHTS.md`](THIRD_PARTY_NOTICES_AND_RIGHTS.md), and [`SECURITY.md`](SECURITY.md).

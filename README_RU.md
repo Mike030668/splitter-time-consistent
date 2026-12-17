@@ -1,4 +1,4 @@
-# Splitter Time-Consistent (`splitter-time-consistent` v3.0.0-rc2)
+# Splitter Time-Consistent (`splitter-time-consistent` v3.0.0)
 
 **[English Version / Основной README](README.md)** · **[Архитектура](docs/architecture.md)** · **[Математика и брандмауэр](docs/math_and_firewall.md)** · **[Обучение](docs/training_and_objectives.md)** · **[Инференс и K22](docs/inference_and_k22.md)** · **[Результаты (`T053`–`T061-B`)](docs/evaluation_and_results.md)** · **[Воспроизводимость и MLOps](docs/reproducibility_and_mlops.md)** · **[История исследований](docs/historical_lineage.md)**
 
@@ -87,10 +87,10 @@ splitter-tc rollout --config configs/v3c_rollout_smoke.json
 
 ---
 
-## 5. Кандидаты Hugging Face, права и цитирование
+## 5. Релизы Hugging Face, лицензии и цитирование
 
-- **Подготовленные кандидаты Hugging Face (пространство `Mike030668`, ожидают раздельного одобрения Владельца по каждому классу артефактов):**
-  - Веса моделей (`safetensors` + `config.json`, загрузчик `splitter_tc`): `Mike030668/splitter-time-consistent` (`v3.0.0`) — раздельное происхождение для `frozen_a42` (`TRAIN364`), `ft_42` (`S3P` с наследованием `TRAIN364`) и `scratch_42` (только `S3P`).
-  - Исходный 3D-датасет примитивов (**`320` синтетических `TRAIN` MP4-клипов + проспективные описания и сцены + очищенный `TRAIN`-only референс-генератор PyBullet, без специфичных эмбеддингов**, `0` запечатанных сплитов): `https://huggingface.co/datasets/Mike030668/splitter3d-physics` (`v0.9.2-train-public`).
+- **Публичные релизы Hugging Face (`Mike030668`):**
+  - **Чекпоинт модели (`Apache-2.0`):** `https://huggingface.co/Mike030668/splitter-time-consistent` (`v3.0.0`) — опубликован исключительно синтетический чекпоинт **`scratch_42`** (`safetensors` + `config.json`, кастомный загрузчик `splitter_tc`). Чекпоинты `frozen_a42` (`TRAIN364`) и `ft_42` (наследующий инициализацию `TRAIN364`) **не публикуются** и удерживаются внутренне до отдельного урегулирования прав перераспространения TGIF.
+  - **Исходный 3D-датасет (`CC BY 4.0` данные / `MIT` референс-генератор):** `https://huggingface.co/datasets/Mike030668/splitter3d-physics` (`v0.9.2-train-public`) — **`320` оригинальных `TRAIN` MP4-клипов** (`64` группы), проспективные описания и сцены, а также очищенный `TRAIN`-only референс-генератор PyBullet (`generator_reference/`, `0` специфичных эмбеддингов, `0` запечатанных сплитов). *Раскрытие:* включённый 8-шаблонный референс-генератор не является сертифицированным точным пайплайном воспроизведения всех 320 исторических видео.
 - **Проверка:** `python -m compileall -q src tests frozen_sources && python -m unittest discover -s tests -v`.
-- См. [`CITATION.cff`](CITATION.cff), [`LICENSE`](LICENSE) (MIT только для оригинального кода), [`DATA_AND_WEIGHTS_RIGHTS.md`](DATA_AND_WEIGHTS_RIGHTS.md), [`THIRD_PARTY_NOTICES_AND_RIGHTS.md`](THIRD_PARTY_NOTICES_AND_RIGHTS.md) и [`SECURITY.md`](SECURITY.md).
+- **Лицензии:** код, конфиги, документация и диаграммы — [`LICENSE`](LICENSE) (**MIT**); кураторские демонстрационные медиа (`media/`) — [`media/LICENSE_CC_BY_4_0.md`](media/LICENSE_CC_BY_4_0.md) (**CC BY 4.0**). См. также [`CITATION.cff`](CITATION.cff), [`DATA_AND_WEIGHTS_RIGHTS.md`](DATA_AND_WEIGHTS_RIGHTS.md), [`THIRD_PARTY_NOTICES_AND_RIGHTS.md`](THIRD_PARTY_NOTICES_AND_RIGHTS.md) и [`SECURITY.md`](SECURITY.md).
