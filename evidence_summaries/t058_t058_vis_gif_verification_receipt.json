@@ -1,0 +1,126 @@
+{
+  "gifs": [
+    {
+      "bytes": 355293,
+      "collapsed_identical_frames": true,
+      "decoded_gif_frames": 1,
+      "gif_filename": "dog_grass_s8599_static_anchor_n5.gif",
+      "logical_slot_count": 6,
+      "per_frame_duration_ms": 500,
+      "sha256": "c9c937f28ae54fc0c1cafd3ddf367954ac899671a8f5f3975a61643f47524f10",
+      "verified_total_duration_ms": 3000
+    },
+    {
+      "bytes": 355293,
+      "collapsed_identical_frames": true,
+      "decoded_gif_frames": 1,
+      "gif_filename": "dog_grass_s8599_static_anchor_n30.gif",
+      "logical_slot_count": 31,
+      "per_frame_duration_ms": 100,
+      "sha256": "d91397738a95a36422584756c0b0f4eb0296a6c85f50f672c15d2bb5d1f902dd",
+      "verified_total_duration_ms": 3100
+    },
+    {
+      "bytes": 2039806,
+      "collapsed_identical_frames": false,
+      "decoded_gif_frames": 6,
+      "gif_filename": "dog_grass_s8599_arm_a_s42_n5.gif",
+      "logical_slot_count": 6,
+      "per_frame_duration_ms": 500,
+      "sha256": "9746bf969872e04080746ec8c66780fa267a19e32d5c13d4071fe5fbdb9e1a52",
+      "verified_total_duration_ms": 3000
+    },
+    {
+      "bytes": 10464166,
+      "collapsed_identical_frames": false,
+      "decoded_gif_frames": 31,
+      "gif_filename": "dog_grass_s8599_arm_a_s42_n30.gif",
+      "logical_slot_count": 31,
+      "per_frame_duration_ms": 100,
+      "sha256": "d0b65cf035fc7c9fa9a5f5e5090b57fbdae7fce3a46c7271691e2f0461c6f98e",
+      "verified_total_duration_ms": 3100
+    },
+    {
+      "bytes": 2119031,
+      "collapsed_identical_frames": false,
+      "decoded_gif_frames": 6,
+      "gif_filename": "dog_grass_s8599_arm_b_s42_n5.gif",
+      "logical_slot_count": 6,
+      "per_frame_duration_ms": 500,
+      "sha256": "9a180a88183d5e6e594821924db92d9726de78584347c7d7430d1221b335eb9c",
+      "verified_total_duration_ms": 3000
+    },
+    {
+      "bytes": 12724217,
+      "collapsed_identical_frames": false,
+      "decoded_gif_frames": 31,
+      "gif_filename": "dog_grass_s8599_arm_b_s42_n30.gif",
+      "logical_slot_count": 31,
+      "per_frame_duration_ms": 100,
+      "sha256": "0d35fd171b6083431d5c0b9ff13380e1da79b60546797f6655ad8a4d0a5966ac",
+      "verified_total_duration_ms": 3100
+    },
+    {
+      "bytes": 448810,
+      "collapsed_identical_frames": true,
+      "decoded_gif_frames": 1,
+      "gif_filename": "phoenix_monet_s8599_static_anchor_n5.gif",
+      "logical_slot_count": 6,
+      "per_frame_duration_ms": 500,
+      "sha256": "c57f875b0cfc822c23e35baaa64dd17a67db43675c4a7f9a190e3a1e79362561",
+      "verified_total_duration_ms": 3000
+    },
+    {
+      "bytes": 448810,
+      "collapsed_identical_frames": true,
+      "decoded_gif_frames": 1,
+      "gif_filename": "phoenix_monet_s8599_static_anchor_n30.gif",
+      "logical_slot_count": 31,
+      "per_frame_duration_ms": 100,
+      "sha256": "d9b334013edfd6a7d0e4c9850f783db7c6f485eeac2affb9a4a6ded8a92d0735",
+      "verified_total_duration_ms": 3100
+    },
+    {
+      "bytes": 2627495,
+      "collapsed_identical_frames": false,
+      "decoded_gif_frames": 6,
+      "gif_filename": "phoenix_monet_s8599_arm_a_s42_n5.gif",
+      "logical_slot_count": 6,
+      "per_frame_duration_ms": 500,
+      "sha256": "3067f144c01ddc2c88cda867406bdc8a413cbeece6e66a1bec12def7a820041e",
+      "verified_total_duration_ms": 3000
+    },
+    {
+      "bytes": 13593482,
+      "collapsed_identical_frames": false,
+      "decoded_gif_frames": 31,
+      "gif_filename": "phoenix_monet_s8599_arm_a_s42_n30.gif",
+      "logical_slot_count": 31,
+      "per_frame_duration_ms": 100,
+      "sha256": "a1970f532dec4d0adeaca9ad461796d9ccdb6af6425f8985e6a02470f0e2b0a9",
+      "verified_total_duration_ms": 3100
+    },
+    {
+      "bytes": 3052397,
+      "collapsed_identical_frames": false,
+      "decoded_gif_frames": 6,
+      "gif_filename": "phoenix_monet_s8599_arm_b_s42_n5.gif",
+      "logical_slot_count": 6,
+      "per_frame_duration_ms": 500,
+      "sha256": "106fa32159648c1526d5038644b1f444dc5f0ab5915e4cc7e7fbcdf9c152c39d",
+      "verified_total_duration_ms": 3000
+    },
+    {
+      "bytes": 14535982,
+      "collapsed_identical_frames": false,
+      "decoded_gif_frames": 31,
+      "gif_filename": "phoenix_monet_s8599_arm_b_s42_n30.gif",
+      "logical_slot_count": 31,
+      "per_frame_duration_ms": 100,
+      "sha256": "16c0daa82735248256fe5badbd2c983f0c75e2a7c51a93e8afff6752b18f9488",
+      "verified_total_duration_ms": 3100
+    }
+  ],
+  "mp4_count": 0,
+  "schema": "stage-a-t058-vis-gif-verification-v2"
+}

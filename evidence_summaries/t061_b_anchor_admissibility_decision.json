@@ -1,0 +1,11 @@
+{
+  "schema": "stc-t061-b-anchor-admissibility-decision-v1",
+  "decided_at_utc": "2026-12-16T10:35:25+00:00",
+  "criterion": "Single well-formed requested object with clearly visible high-contrast surface pattern (sphere) or at least two distinct solid-colored rigid faces (cube), clean tabletop/background, not wireframe/monochrome/malformed.",
+  "patterned_sphere": "ADMISSIBLE",
+  "colored_cube": "ADMISSIBLE",
+  "notes": {
+    "patterned_sphere": "Single well-formed matte white sphere with razor-sharp, high-contrast black and red checkered grid stripes resting on a plain light gray matte tabletop against a clean solid dark background. Unmistakable surface landmarks.",
+    "colored_cube": "Single sharp-edged rigid 3D cube with crisp corners and two unmistakably distinct solid-colored visible faces (bright yellow left and top faces; bright/deep blue right face with a sharp triangular highlight/shadow facet) on a clean tabletop against a dark blue gradient background. Honest layout/color disclosure: K22 Prior omitted the requested red top face (rendering top face yellow with only a thin warm rim along the center vertical edge) and tinted the tabletop/background blue; satisfies the >=2 distinct colored rigid faces criterion."
+  }
+}

@@ -1,0 +1,44 @@
+name: CI (CPU Synthetic & Offline Reproducibility)
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  cpu-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install CPU dependencies and editable package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch
+          python -m pip install numpy pillow safetensors
+          python -m pip install --no-deps --no-build-isolation -e .
+
+      - name: Compile-check all Python sources
+        run: python -m compileall -q src tests frozen_sources
+
+      - name: Run synthetic CPU & offline reproducibility test suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Verify CLI check-env, config validation, and synthetic rollout
+        run: |
+          splitter-tc check-env
+          splitter-tc validate-config --config configs/v3c_rollout_smoke.json
+          splitter-tc validate-config --config configs/v3c_train_template.json
+          splitter-tc validate-config --config configs/k22_decode_pinned.json
+          splitter-tc rollout --config configs/v3c_rollout_smoke.json
+
+      - name: Security & privacy leak scan
+        run: |
+          ! grep -rnE "/srv/|/home/|\.control|@_gdrive|Z2-A001|drive\.google\.com|hf_[A-Za-z0-9]{10}|ghp_[A-Za-z0-9]{10}" src tests configs docs README.md README_RU.md

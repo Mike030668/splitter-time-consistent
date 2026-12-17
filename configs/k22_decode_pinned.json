@@ -1,0 +1,14 @@
+{
+  "schema": "splitter-tc-decode-config-v1",
+  "prior_repo_id": "kandinsky-community/kandinsky-2-2-prior",
+  "prior_revision": "9fc51ad5732afc5d031724219d22e6c42179c5a8",
+  "decoder_repo_id": "kandinsky-community/kandinsky-2-2-decoder",
+  "decoder_revision": "9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3",
+  "seed": 8599,
+  "height": 768,
+  "width": 768,
+  "num_inference_steps": 50,
+  "guidance_scale": 4.0,
+  "dtype": "float16",
+  "latent_modification_policy": "ZERO_NORMALIZATION_ZERO_CLIPPING_ZERO_MODIFICATION"
+}

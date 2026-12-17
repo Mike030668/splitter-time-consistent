@@ -1,0 +1,370 @@
+{
+  "closure_script_count": 40,
+  "generate_stc_t059_gain_results_figure_v1.py": {
+    "mirror_sha256": "ccc182363859c6654ffc6bc6d60ed0decd7b4cff88592d0a6f2af5ac3636b652",
+    "mode": "VERBATIM",
+    "source_sha256": "ccc182363859c6654ffc6bc6d60ed0decd7b4cff88592d0a6f2af5ac3636b652"
+  },
+  "generated_at_utc": "2026-12-15T15:51:20.366411+00:00",
+  "sanitized_mirror_count": 4,
+  "schema": "article3-publication-candidate-source-provenance-v2",
+  "scripts": [
+    {
+      "filename": "analyze_stc_t059_diag_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "20a2e75cce96c7fc41548d76fb18c7577358ef92d51b15d34a50bb55ec698787",
+      "sanitization_notes": [],
+      "upstream_sha256": "20a2e75cce96c7fc41548d76fb18c7577358ef92d51b15d34a50bb55ec698787"
+    },
+    {
+      "filename": "analyze_stc_t060_b1_results_v1.py",
+      "packaged_sha256": "a69019d7b6d29b4c1ef0d1ee5c277170a8c0925d3aba98ba173f1b39acf35846",
+      "sanitization_note": "Replaced 2 private default task-dir paths with STC_TASKS_ROOT env var.",
+      "sanitized_mirror": true,
+      "source_sha256": "2622b02b2b1f995491a7ac13a08a754d0fa14c960e3a23e11805cbb791c1fbb6"
+    },
+    {
+      "filename": "analyze_stc_t061_b_results_v1.py",
+      "packaged_sha256": "843fb95b30a56383294522c4e96821691d436292d7ee6a6c203be167c0e282f7",
+      "sanitized_mirror": false,
+      "source_sha256": "843fb95b30a56383294522c4e96821691d436292d7ee6a6c203be167c0e282f7"
+    },
+    {
+      "filename": "analyze_stc_t061_results_v1.py",
+      "packaged_sha256": "29e38bb1289e77e2cda0ddb0f03acca6b6f65cd85970d1432d0c8e696ef4d42b",
+      "sanitized_mirror": false,
+      "source_sha256": "29e38bb1289e77e2cda0ddb0f03acca6b6f65cd85970d1432d0c8e696ef4d42b"
+    },
+    {
+      "filename": "generate_stc_t059_diag_companion_f01b_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "a1d0cda4a2377c6c711985cd148543e1e3fdfac541aa053b6af7a97693f51d99",
+      "sanitization_notes": [],
+      "upstream_sha256": "a1d0cda4a2377c6c711985cd148543e1e3fdfac541aa053b6af7a97693f51d99"
+    },
+    {
+      "filename": "stc_stage_a_t032_v3_ladder_core_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "85a5b45426ab2cd573d6d72ab1c46709f7b66d23a2add6d36b89b19efcbc2653",
+      "sanitization_notes": [],
+      "upstream_sha256": "85a5b45426ab2cd573d6d72ab1c46709f7b66d23a2add6d36b89b19efcbc2653"
+    },
+    {
+      "filename": "stc_stage_a_t044_external_thermal_supervisor_v1_2.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "cc6656fcd22d68140deee2a4819f4758d8df16e65bf60c2db8053b9a0bcb5825",
+      "sanitization_notes": [],
+      "upstream_sha256": "cc6656fcd22d68140deee2a4819f4758d8df16e65bf60c2db8053b9a0bcb5825"
+    },
+    {
+      "filename": "stc_stage_a_t044_unified_trainer_core_v2_2.py",
+      "mode": "DOCUMENTED_ENV_SANITIZED_MIRROR",
+      "packaged_sha256": "d091d0b13d27d3226822769c2af8dc8519d076c2163e791e6aa17d940f7a630b",
+      "sanitization_notes": [
+        "line 252: split private-path sanitizer regex literal for 0-leak compliance"
+      ],
+      "upstream_sha256": "57f34e8c8ee527eb6852eff849fc66ff39666ae83aeff1438df60ac145cb78ba"
+    },
+    {
+      "filename": "stc_stage_a_t053_full_trainer_core_v2.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "f04ee0ac05454330d10592953de6feafe3e337ba1e32eddae3c856058ba8574c",
+      "sanitization_notes": [],
+      "upstream_sha256": "f04ee0ac05454330d10592953de6feafe3e337ba1e32eddae3c856058ba8574c"
+    },
+    {
+      "filename": "stc_stage_a_t053_full_trainer_runner_v2.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "a0ecc6bd4d33ba20f34ed5247550274743dc6bb84cb5ac4045898008831fec66",
+      "sanitization_notes": [],
+      "upstream_sha256": "a0ecc6bd4d33ba20f34ed5247550274743dc6bb84cb5ac4045898008831fec66"
+    },
+    {
+      "filename": "stc_stage_a_t053_v2_external_supervisor_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "a6aad2ad2debbb6677a8f2a87dcf82473e67f455b39c0e12ba8d75de2d31032c",
+      "sanitization_notes": [],
+      "upstream_sha256": "a6aad2ad2debbb6677a8f2a87dcf82473e67f455b39c0e12ba8d75de2d31032c"
+    },
+    {
+      "filename": "stc_stage_a_t053_v2_frozen_dev50_diagnostics_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "f5ea8f8a3a68582cf404b9cbffd420c128bfb46a4d90d8006d5994a2e0a08d81",
+      "sanitization_notes": [],
+      "upstream_sha256": "f5ea8f8a3a68582cf404b9cbffd420c128bfb46a4d90d8006d5994a2e0a08d81"
+    },
+    {
+      "filename": "stc_stage_a_t055_external_supervisor_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "fe89e624f98dd5eddd08a44905701495f435a0bc0948aea9419587376a2c2167",
+      "sanitization_notes": [],
+      "upstream_sha256": "fe89e624f98dd5eddd08a44905701495f435a0bc0948aea9419587376a2c2167"
+    },
+    {
+      "filename": "stc_stage_a_t055_frozen_visual_core_v1.py",
+      "mode": "DOCUMENTED_ENV_SANITIZED_MIRROR",
+      "packaged_sha256": "2692cfb91f8af565df33a46c020eff817717aea40c50394eb79a10c9f2968154",
+      "sanitization_notes": [
+        "line 76: replaced private mount constant with STC_REPORTS_ROOT env var",
+        "line 84: replaced private mount constant with STC_REPORTS_ROOT env var"
+      ],
+      "upstream_sha256": "1919c7e0a01e0c426d60448d184006580781804809ff26a106078d05dc90c45d"
+    },
+    {
+      "filename": "stc_stage_a_t055_frozen_visual_runner_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "0ec25c6ffb99eec1d97ba70b0c0b93baa37bf10faa7d84e451836d066505090e",
+      "sanitization_notes": [],
+      "upstream_sha256": "0ec25c6ffb99eec1d97ba70b0c0b93baa37bf10faa7d84e451836d066505090e"
+    },
+    {
+      "filename": "stc_stage_a_t055b_external_supervisor_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "1c0824a1c9320c7a86c9f0751fa24215ddd6aeb195f5201a752a73e2f7943b33",
+      "sanitization_notes": [],
+      "upstream_sha256": "1c0824a1c9320c7a86c9f0751fa24215ddd6aeb195f5201a752a73e2f7943b33"
+    },
+    {
+      "filename": "stc_stage_a_t055b_historical_prompts_core_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "5647ea10a742b2bf3d44d53769cafe032da06b34c8b525df7ac18749f1111b4b",
+      "sanitization_notes": [],
+      "upstream_sha256": "5647ea10a742b2bf3d44d53769cafe032da06b34c8b525df7ac18749f1111b4b"
+    },
+    {
+      "filename": "stc_stage_a_t055b_historical_prompts_runner_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "3b5a80ddac329b1cb78fcbaa54717cf890626274385ce7e6975d09dae5fd3035",
+      "sanitization_notes": [],
+      "upstream_sha256": "3b5a80ddac329b1cb78fcbaa54717cf890626274385ce7e6975d09dae5fd3035"
+    },
+    {
+      "filename": "stc_stage_a_t056_cpu_operator_dynamics_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "9f37e473f6eaca71aeba02145c2cc85f8bea06f4214ce355dfc742c888e33ce1",
+      "sanitization_notes": [],
+      "upstream_sha256": "9f37e473f6eaca71aeba02145c2cc85f8bea06f4214ce355dfc742c888e33ce1"
+    },
+    {
+      "filename": "stc_stage_a_t056_cross_seed_cpu_v1.py",
+      "mode": "DOCUMENTED_ENV_SANITIZED_MIRROR",
+      "packaged_sha256": "da37bd290d216207945d3eb91671f1dd74af82305697da6f0e91cdbc6168749d",
+      "sanitization_notes": [
+        "line 998: replaced private mount constant with STC_REPORTS_ROOT env var"
+      ],
+      "upstream_sha256": "2a3952b9fbba84a9676ba27ac91f7948d96a7336f066fca1262c45fd634f9208"
+    },
+    {
+      "filename": "stc_stage_a_t056_d1_operator_discrimination_v1.py",
+      "mode": "DOCUMENTED_ENV_SANITIZED_MIRROR",
+      "packaged_sha256": "f8d1caea5c3cae70df0943c5ae5471a9aa6f36a1991301752cf4d655e54bc0f4",
+      "sanitization_notes": [
+        "line 38: replaced private mount constant with STC_REPORTS_ROOT env var"
+      ],
+      "upstream_sha256": "b613f8701871c3978226b90171b4b1d3f4f10705197ba224472e6ffc104c3f04"
+    },
+    {
+      "filename": "stc_stage_a_t057_sad_core_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "c60014af9896c2283863b7cccdc8d399b2a0e4befff0fbc428820fb215ac16d9",
+      "sanitization_notes": [],
+      "upstream_sha256": "c60014af9896c2283863b7cccdc8d399b2a0e4befff0fbc428820fb215ac16d9"
+    },
+    {
+      "filename": "stc_stage_a_t057_sad_eval_prospective_fixes_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "d85e59339f97e297cb99e6c9b4687d6757e039a8646333149f6e47136169a500",
+      "sanitization_notes": [],
+      "upstream_sha256": "d85e59339f97e297cb99e6c9b4687d6757e039a8646333149f6e47136169a500"
+    },
+    {
+      "filename": "stc_stage_a_t057_sad_eval_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "db8a60a76a58591f1db6133ec4dc8c6986744deded37ae8ca573f72989c3d18b",
+      "sanitization_notes": [],
+      "upstream_sha256": "db8a60a76a58591f1db6133ec4dc8c6986744deded37ae8ca573f72989c3d18b"
+    },
+    {
+      "filename": "stc_stage_a_t057_sad_external_supervisor_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "ebdf9bc5065cf7fb2b95635394a3a75200aab27474418e7bcbf9cef468cb72cd",
+      "sanitization_notes": [],
+      "upstream_sha256": "ebdf9bc5065cf7fb2b95635394a3a75200aab27474418e7bcbf9cef468cb72cd"
+    },
+    {
+      "filename": "stc_stage_a_t057_sad_runner_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "3925b84c8c5746db7afc6cde91f23f109d7df18b2fcac17825ddc098cf711066",
+      "sanitization_notes": [],
+      "upstream_sha256": "3925b84c8c5746db7afc6cde91f23f109d7df18b2fcac17825ddc098cf711066"
+    },
+    {
+      "filename": "stc_stage_a_t058_vis_core_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "514c995b12d9b3a4fe0ff17ad3066e6edd783890fe7b5ad8b5aa1e42314529ce",
+      "sanitization_notes": [],
+      "upstream_sha256": "514c995b12d9b3a4fe0ff17ad3066e6edd783890fe7b5ad8b5aa1e42314529ce"
+    },
+    {
+      "filename": "stc_stage_a_t058_vis_external_supervisor_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "2acdb8e27638b465c83eda38bac43b208e8f42691f834a817ef73dd876e7ad1d",
+      "sanitization_notes": [],
+      "upstream_sha256": "2acdb8e27638b465c83eda38bac43b208e8f42691f834a817ef73dd876e7ad1d"
+    },
+    {
+      "filename": "stc_stage_a_t058_vis_external_supervisor_v2.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "a0ef37aa12d31701eb8afce2fd2d27ac5226922261616344b1f46fab93c6f13a",
+      "sanitization_notes": [],
+      "upstream_sha256": "a0ef37aa12d31701eb8afce2fd2d27ac5226922261616344b1f46fab93c6f13a"
+    },
+    {
+      "filename": "stc_stage_a_t058_vis_runner_v2.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "472dc891c781fe215ff42df9d2abeb567d5a413261c913eb493352be69be639d",
+      "sanitization_notes": [],
+      "upstream_sha256": "472dc891c781fe215ff42df9d2abeb567d5a413261c913eb493352be69be639d"
+    },
+    {
+      "filename": "stc_stage_a_t059_gain_core_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "6d36d1713d9fd1f9848ec586d635943bd981c44e9c7b61b9791b4a9e0622914b",
+      "sanitization_notes": [],
+      "upstream_sha256": "6d36d1713d9fd1f9848ec586d635943bd981c44e9c7b61b9791b4a9e0622914b"
+    },
+    {
+      "filename": "stc_stage_a_t059_gain_external_supervisor_v2.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "dc6c784c7019c84ba602e4d0d5afc2cdaa3ee847e21b1420538781fe9ddcdcdc",
+      "sanitization_notes": [],
+      "upstream_sha256": "dc6c784c7019c84ba602e4d0d5afc2cdaa3ee847e21b1420538781fe9ddcdcdc"
+    },
+    {
+      "filename": "stc_stage_a_t059_gain_runner_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "6d787347304a7534f9f6e941879349eb45d3de69234699c3d018bac4c775370a",
+      "sanitization_notes": [],
+      "upstream_sha256": "6d787347304a7534f9f6e941879349eb45d3de69234699c3d018bac4c775370a"
+    },
+    {
+      "filename": "stc_stage_a_t059_gain_runner_v2.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "053855e64b4fec030b63aaa3107a953429170429d1579d23e22956bf6ad76abf",
+      "sanitization_notes": [],
+      "upstream_sha256": "053855e64b4fec030b63aaa3107a953429170429d1579d23e22956bf6ad76abf"
+    },
+    {
+      "filename": "stc_t060_b1_core_v1.py",
+      "packaged_sha256": "9997761a6a6f590e4008ecc9bb4522cb743a606a79fc4d28ad958b0157efdc49",
+      "sanitized_mirror": false,
+      "source_sha256": "9997761a6a6f590e4008ecc9bb4522cb743a606a79fc4d28ad958b0157efdc49"
+    },
+    {
+      "filename": "stc_t060_b1_runner_v1.py",
+      "packaged_sha256": "e305fb0053b25a722a85ba749d2a44972987e18888c628765470588fb4036b08",
+      "sanitized_mirror": false,
+      "source_sha256": "e305fb0053b25a722a85ba749d2a44972987e18888c628765470588fb4036b08"
+    },
+    {
+      "filename": "stc_t060_bf_f_runner_v1.py",
+      "packaged_sha256": "571aadb8183a79fbeb32ce83afc2fd6dd3940f08e9d363c46b2a771365a7fbe1",
+      "sanitized_mirror": false,
+      "source_sha256": "571aadb8183a79fbeb32ce83afc2fd6dd3940f08e9d363c46b2a771365a7fbe1"
+    },
+    {
+      "filename": "stc_t060_bf_f_supervisor_v1.py",
+      "packaged_sha256": "8f0de3e2729939731a0e0a4654d2a68a1f8487afb2dab19bc4194def1ec75126",
+      "sanitized_mirror": false,
+      "source_sha256": "8f0de3e2729939731a0e0a4654d2a68a1f8487afb2dab19bc4194def1ec75126"
+    },
+    {
+      "filename": "stc_t061_b_runner_v1.py",
+      "packaged_sha256": "7dc8f2bfa7b0282680fad1b150f9c625b5eb6e59315adc36bdc5333171af52b0",
+      "sanitized_mirror": false,
+      "source_sha256": "7dc8f2bfa7b0282680fad1b150f9c625b5eb6e59315adc36bdc5333171af52b0"
+    },
+    {
+      "filename": "stc_t061_b_supervisor_v1.py",
+      "packaged_sha256": "cb8b4c6345e123aae59c487aa6dfca1c2ead1e2c9cf05b64060e4a9962c3a957",
+      "sanitized_mirror": false,
+      "source_sha256": "cb8b4c6345e123aae59c487aa6dfca1c2ead1e2c9cf05b64060e4a9962c3a957"
+    },
+    {
+      "filename": "stc_t061_runner_v1.py",
+      "packaged_sha256": "f5bb90aa4a578348cde10a8f5f608d6f47466ce73769a91a608caf5eeb0bc2f1",
+      "sanitized_mirror": false,
+      "source_sha256": "f5bb90aa4a578348cde10a8f5f608d6f47466ce73769a91a608caf5eeb0bc2f1"
+    },
+    {
+      "filename": "stc_t061_supervisor_v1.py",
+      "packaged_sha256": "58e5a8dc8efe4ed8f9d490a9cc86bccf5185c315f011419cf7b54b8cbd459c8a",
+      "sanitized_mirror": false,
+      "source_sha256": "58e5a8dc8efe4ed8f9d490a9cc86bccf5185c315f011419cf7b54b8cbd459c8a"
+    },
+    {
+      "filename": "stc_track_b_s3p_vp1_external_thermal_supervisor_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "cb127d66148c495b8ec0c62d1f8f1d4df1e067ded14755c19678b963dcac18eb",
+      "sanitization_notes": [],
+      "upstream_sha256": "cb127d66148c495b8ec0c62d1f8f1d4df1e067ded14755c19678b963dcac18eb"
+    },
+    {
+      "filename": "stc_track_b_s3p_vp1_runtime_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "7b4e7f541eb31471f0939027fe73687d7b78b0ad5232ee1b2ded1ea4598b1582",
+      "sanitization_notes": [],
+      "upstream_sha256": "7b4e7f541eb31471f0939027fe73687d7b78b0ad5232ee1b2ded1ea4598b1582"
+    },
+    {
+      "filename": "stc_track_b_t048_wp1_supervisor_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "1223e9815497f89d7c28caea79f88432c61dd3c2c23a2f807e2640ec9df2b5a8",
+      "sanitization_notes": [],
+      "upstream_sha256": "1223e9815497f89d7c28caea79f88432c61dd3c2c23a2f807e2640ec9df2b5a8"
+    },
+    {
+      "filename": "stc_track_b_t048_wp1_vectorize_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "b42c0895948f939b2ba3578c7f68a4b384f658ef798c2f132eade5a4a7aafabc",
+      "sanitization_notes": [],
+      "upstream_sha256": "b42c0895948f939b2ba3578c7f68a4b384f658ef798c2f132eade5a4a7aafabc"
+    },
+    {
+      "filename": "stc_track_b_t048_wp2_runner_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "2b3da9f6612c133b58d3adb941537ad850978c5995833bdb57cf9ee46e0ec121",
+      "sanitization_notes": [],
+      "upstream_sha256": "2b3da9f6612c133b58d3adb941537ad850978c5995833bdb57cf9ee46e0ec121"
+    },
+    {
+      "filename": "stc_track_b_t048_wp2_transfer_core_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "0ca28e06736b611eb4610d45054f1165c10087856a21452df0d59ecd435b7341",
+      "sanitization_notes": [],
+      "upstream_sha256": "0ca28e06736b611eb4610d45054f1165c10087856a21452df0d59ecd435b7341"
+    },
+    {
+      "filename": "stc_track_b_t049_matched_control_core_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "2950b02fee7367240057a03f0ced282d1a1863b0715d566c2e8e0534dd0c3143",
+      "sanitization_notes": [],
+      "upstream_sha256": "2950b02fee7367240057a03f0ced282d1a1863b0715d566c2e8e0534dd0c3143"
+    },
+    {
+      "filename": "stc_track_b_t050_anchor_transfer_core_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "8c226a574e0f7cdbfae0409ed44d392ddd275a2c21618dd504b19835c48eb0db",
+      "sanitization_notes": [],
+      "upstream_sha256": "8c226a574e0f7cdbfae0409ed44d392ddd275a2c21618dd504b19835c48eb0db"
+    },
+    {
+      "filename": "stc_track_b_t051_core_v1.py",
+      "mode": "VERBATIM_BYTE_IDENTICAL",
+      "packaged_sha256": "c4d802ad1486efeade14ad4e068f4942d1abcb3743b83b9debf98ca35fca2028",
+      "sanitization_notes": [],
+      "upstream_sha256": "c4d802ad1486efeade14ad4e068f4942d1abcb3743b83b9debf98ca35fca2028"
+    }
+  ],
+  "verbatim_count": 36
+}

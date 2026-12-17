@@ -1,0 +1,38 @@
+{
+  "checkpoint_sha256s": {
+    "frozen_a42": "d483fe17ff9188b49cbe0a9685de139d6e9b6ce40aa8ba33c87312278243c35e",
+    "ft_42": "23865e26d186bf3c517537f0506f245b68a67fb2027579021048a586583c7729",
+    "scratch_42": "ccd08608b3334b4d59973d900c0af4681d179cf093f19ede2fa783c2baadd310"
+  },
+  "cpu_forwards_cap": 192,
+  "execution_released": false,
+  "owner_signoff_id": "PENDING_OWNER_GO",
+  "p01_independent": true,
+  "pinned_script_sha256s": {
+    "stc_stage_a_t032_v3_ladder_core_v1.py": "85a5b45426ab2cd573d6d72ab1c46709f7b66d23a2add6d36b89b19efcbc2653",
+    "stc_stage_a_t044_unified_trainer_core_v2_2.py": "57f34e8c8ee527eb6852eff849fc66ff39666ae83aeff1438df60ac145cb78ba",
+    "stc_stage_a_t055_frozen_visual_runner_v1.py": "0ec25c6ffb99eec1d97ba70b0c0b93baa37bf10faa7d84e451836d066505090e",
+    "stc_stage_a_t055b_historical_prompts_runner_v1.py": "3b5a80ddac329b1cb78fcbaa54717cf890626274385ce7e6975d09dae5fd3035",
+    "stc_stage_a_t058_vis_core_v1.py": "514c995b12d9b3a4fe0ff17ad3066e6edd783890fe7b5ad8b5aa1e42314529ce",
+    "stc_stage_a_t058_vis_external_supervisor_v2.py": "a0ef37aa12d31701eb8afce2fd2d27ac5226922261616344b1f46fab93c6f13a",
+    "stc_stage_a_t058_vis_runner_v2.py": "472dc891c781fe215ff42df9d2abeb567d5a413261c913eb493352be69be639d",
+    "stc_stage_a_t059_gain_core_v1.py": "6d36d1713d9fd1f9848ec586d635943bd981c44e9c7b61b9791b4a9e0622914b",
+    "stc_t061_runner_v1.py": "f5bb90aa4a578348cde10a8f5f608d6f47466ce73769a91a608caf5eeb0bc2f1",
+    "stc_t061_supervisor_v1.py": "58e5a8dc8efe4ed8f9d490a9cc86bccf5185c315f011419cf7b54b8cbd459c8a"
+  },
+  "prior_calls_cap": 2,
+  "protected_splits_sealed": true,
+  "pubcand_v2_unchanged": true,
+  "scenario_prompts": {
+    "sphere_interact": "Two colored spheres on a plain light gray matte tabletop, a bright blue sphere on the left moving right toward and contacting a stationary bright yellow sphere on the right, fixed studio camera, soft neutral lighting, clean solid background.",
+    "sphere_translate": "A single bright red glossy sphere translating smoothly from left to right across a plain light gray matte tabletop, fixed studio camera, soft neutral lighting, clean solid background."
+  },
+  "schema": "stc-t061-execution-manifest-v1",
+  "t055b_prior_npz_sha256": "b9dda1ba568a0d0db3fd012ffa48d6c5e70c766b38bd783df3214fcfec2e4e77",
+  "t060_closed_unchanged": true,
+  "training_updates_cap": 0,
+  "vision_calls_cap": 0,
+  "visual_k22_calls_cap": 109,
+  "visual_max_calls_per_launch": 31,
+  "visual_max_launches": 4
+}

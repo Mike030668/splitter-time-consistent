@@ -1,0 +1,11 @@
+{
+  "schema": "stc-t061-anchor-admissibility-decision-v1",
+  "decided_at_utc": "2026-12-16T08:45:15+00:00",
+  "criterion": "visible requested objects distinguishable, not wireframe-only or severely malformed",
+  "sphere_translate": "ADMISSIBLE",
+  "sphere_interact": "ADMISSIBLE",
+  "notes": {
+    "sphere_translate": "Single bright red glossy sphere clearly visible and well-formed on a light gray matte tabletop against a clean dark solid background; centered at ord 0; no wireframe or malformation.",
+    "sphere_interact": "Two clearly distinguishable well-formed colored spheres (one bright yellow, one bright blue) resting on a light tabletop; no wireframe or malformation. Honest spatial note: yellow sphere appears on the left and blue sphere on the right (already near/touching at ord 0) against a blue background, which will be disclosed in reporting and handled carefully in offline color segmentation."
+  }
+}

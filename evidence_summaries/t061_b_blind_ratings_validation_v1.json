@@ -1,0 +1,15 @@
+{
+  "errors": [],
+  "exact_t058_axes_checked": [
+    "motion_activity",
+    "action_coherence",
+    "event_continuity",
+    "interaction_plausibility",
+    "relevant_property_retention",
+    "artifacts_severity",
+    "frame_to_frame_discontinuities"
+  ],
+  "structural_check_only_note": "Schema validation checks structure (7 verbatim T058 axes on integer 0-4 + 5 visual distinction fields), not semantic validity.",
+  "valid": true,
+  "validated_row_count": 8
+}

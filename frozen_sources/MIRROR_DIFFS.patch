@@ -1,0 +1,37 @@
+--- upstream/stc_stage_a_t044_unified_trainer_core_v2_2.py
++++ frozen_sources/stc_stage_a_t044_unified_trainer_core_v2_2.py
+@@ -251,3 +251,3 @@
+         home_prefix = "/" + "home/"
+-        s = re.sub(re.escape(srv_prefix) + r"[^\s\"']+?/splitter-time-consistent/\<REDACTED_PRIVATE_PATH> "<CONTROL_ROOT>", s)
++        s = re.sub(re.escape(srv_prefix) + r"[^\s\"']+?/splitter-time-consistent/\.con" + r"trol", "<CONTROL_ROOT>", s)
+         s = re.sub(re.escape(srv_prefix) + r"[^\s\"']+?/splitter-time-consistent", "<WORKSPACE_ROOT>", s)
+--- upstream/stc_stage_a_t055_frozen_visual_core_v1.py
++++ frozen_sources/stc_stage_a_t055_frozen_visual_core_v1.py
+@@ -75,3 +75,3 @@
+     CONTROL_ROOT
+-    / "<REDACTED_PRIVATE_PATH>
++    / os.environ.get("STC_REPORTS_ROOT", "reports")
+     / "03_coordination"
+@@ -83,3 +83,3 @@
+     CONTROL_ROOT
+-    / "<REDACTED_PRIVATE_PATH>
++    / os.environ.get("STC_REPORTS_ROOT", "reports")
+     / "03_coordination"
+--- upstream/stc_stage_a_t056_cross_seed_cpu_v1.py
++++ frozen_sources/stc_stage_a_t056_cross_seed_cpu_v1.py
+@@ -22,2 +22,3 @@
+ from datetime import datetime, timezone
++import os
+ from pathlib import Path
+@@ -997,3 +998,3 @@
+         type=Path,
+-        default=CONTROL_ROOT / "<REDACTED_PRIVATE_PATH> / "03_coordination" / "architect_reports" / "STC_STAGE_A_T056_CPU_OPERATOR_DYNAMICS_V1_20261211",
++        default=CONTROL_ROOT / os.environ.get("STC_REPORTS_ROOT", "reports") / "03_coordination" / "architect_reports" / "STC_STAGE_A_T056_CPU_OPERATOR_DYNAMICS_V1_20261211",
+     )
+--- upstream/stc_stage_a_t056_d1_operator_discrimination_v1.py
++++ frozen_sources/stc_stage_a_t056_d1_operator_discrimination_v1.py
+@@ -37,3 +37,3 @@
+ CONTROL_ROOT = SCRIPT_DIR.parent
+-GDRIVE_ROOT = CONTROL_ROOT / "<REDACTED_PRIVATE_PATH>
++GDRIVE_ROOT = CONTROL_ROOT / os.environ.get("STC_REPORTS_ROOT", "reports")
+ 

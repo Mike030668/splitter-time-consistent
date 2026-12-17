@@ -1,0 +1,56 @@
+{
+  "arm_b_sparse_diagnostic_excluded_from_blinded_set": true,
+  "arms": {
+    "arm_a_alpha1": {
+      "blind_code": "BF_SEQ_03",
+      "milestone_observation": "Across f00, f06, f12, f18, f24, and f30, the dancer maintains a stable left-facing head profile and elevated right arm, with cleaner backlight preservation than BF_SEQ_01. However, f06, f12, and f18 exhibit the same core anatomical error: a third leg/foot-like protrusion extends upward-right out of the tutu edge while both original legs (standing leg and bent left leg) remain visible beneath the tutu. By f24 the protrusion retracts into a pointed tutu flare, and by f30 the tutu settles back toward a normal silhouette with the bent left leg slightly lower.",
+      "na_rationale": "interaction_plausibility marked N/A because the solo backlit silhouette ballet exercise presents no external object, barre, prop, or multi-agent interaction opportunity beyond static floor contact.",
+      "scores": {
+        "action_coherence": 2,
+        "artifacts_severity": 2,
+        "event_continuity": 3,
+        "frame_to_frame_discontinuities": 3,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 2,
+        "relevant_property_retention": 3
+      },
+      "temporal_progression_observation": "On the dense 31-frame grid (f00..f30), no genuine articulated leg/foot battement frappe occurs. Instead of unfolding the bent working leg, the sequence executes a single, mostly smooth chronological arc in which a spurious third leg/foot-like extension emerges from the right edge of the tutu at f01->f02, slowly elongates/thickens through f18 (with minor frame-to-frame width flicker across f19..f23), and retracts smoothly back into the tutu across f24..f26, followed by subtle settling of the tutu and slight downward drift of the bent left leg over f27..f30. There are no abrupt reset loops or head flips."
+    },
+    "arm_a_alpha2": {
+      "blind_code": "BF_SEQ_01",
+      "milestone_observation": "Across f00, f06, f12, f18, f24, and f30, the silhouette shows large pose and lighting changes: at f06 and f18 the right arm lifts and an anatomically impossible third leg/foot-like extension protrudes upward-right from the edge of the tutu while both original legs (straight standing leg and bent left leg) remain clearly visible below the tutu. At f12, f24, and f30 the right arm drops downward and the protrusion disappears. The head/bun orientation flips between facing left (f00, f12, f24, f30) and facing right (f06, f18), and the white backlight halo distorts and develops horizontal streaking by f24 and f30.",
+      "na_rationale": "interaction_plausibility marked N/A because the solo backlit silhouette ballet exercise presents no external object, barre, prop, or multi-agent interaction opportunity beyond static floor contact.",
+      "scores": {
+        "action_coherence": 1,
+        "artifacts_severity": 1,
+        "event_continuity": 1,
+        "frame_to_frame_discontinuities": 1,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 3,
+        "relevant_property_retention": 2
+      },
+      "temporal_progression_observation": "On the dense 31-frame grid (f00..f30), no genuine articulated leg/foot battement frappe occurs. Instead, the sequence cycles through two abrupt extension-and-retraction loops of a spurious third limb morphing out of the right side of the tutu while both lower legs remain largely locked in their initial standing-plus-bent-knee configuration: an abrupt jump at f00->f01 launches the protrusion and arm lift (held/wobbling f01..f08), an abrupt drop/retraction occurs at f09->f10 (held f10..f13), a second abrupt re-extension occurs at f13->f14 (held/wobbling with head-flip flicker through f23), and a final abrupt arm drop and retraction occurs at f23->f24 accompanied by backlight halo streaking through f30, with only slight drift in the bent lower leg near f28..f30."
+    },
+    "static_anchor": {
+      "blind_code": "BF_SEQ_02",
+      "milestone_observation": "Across all six milestones (f00, f06, f12, f18, f24, f30), the image is visually identical and completely frozen: the dancer's head, bun, arms, tutu pleats, bent left leg, standing right leg, backlight halo, and floor shadow show zero perceptible change. Visual quality is crisp and artifact-free, but no ballet action occurs.",
+      "na_rationale": "interaction_plausibility marked N/A because the solo backlit silhouette ballet exercise presents no external object, barre, prop, or multi-agent interaction opportunity beyond static floor contact.",
+      "scores": {
+        "action_coherence": 1,
+        "artifacts_severity": 4,
+        "event_continuity": 1,
+        "frame_to_frame_discontinuities": 4,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 0,
+        "relevant_property_retention": 3
+      },
+      "temporal_progression_observation": "On the dense 31-frame grid (f00..f30), the sequence is a complete static freeze. Zero articulated leg/foot ballet motion, zero pose drift, and zero camera or lighting shift occur across all 31 native frames."
+    }
+  },
+  "generated_at_utc": "2026-12-16T07:06:22.926854+00:00",
+  "no_aggregate_score": true,
+  "pairwise_blinded_comparison_note": "None of the three sequences achieves genuine articulated battement frappe motion of the working leg. BF_SEQ_02 is completely frozen across all 31 native frames (cleanest visually and completely free of jumps or artifacts, but zero motion). Both BF_SEQ_01 and BF_SEQ_03 produce visual motion but suffer from the same severe anatomical failure: both lower legs remain beneath the tutu while a third leg/foot-like protrusion morphs out of the right edge of the tutu. Between the two moving sequences, BF_SEQ_03 is substantially smoother and more temporally coherent than BF_SEQ_01\u2014forming a single continuous extension-and-retraction arc with stable left-facing head orientation and cleaner lighting\u2014whereas BF_SEQ_01 exhibits two abrupt reset-like cycles (f09->f10, f13->f14, f23->f24), erratic head/bun flipping, larger frame-to-frame jumps, and late-sequence backlight halo streaking.",
+  "prompt_id": "battement_frappe",
+  "schema": "stc-t060-bf-f-unblinded-visual-eval-v1",
+  "single_rater_no_consensus_claim": true
+}

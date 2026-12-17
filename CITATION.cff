@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, architecture, or empirical benchmarks, please cite this repository and the associated research lineage."
+title: "Splitter Time-Consistent (OFL / Splitter V3c): Decoder-Free Explicit Latent Increment Learning"
+version: "3.0.0"
+date-released: "2026-12-17"
+license: "MIT"
+repository-code: "https://github.com/Mike030668/splitter-time-consistent"
+authors:
+  - family-names: "Puzitskiy"
+    given-names: "Mikhail"
+references:
+  - type: software
+    title: "Rotation_T2I_to_T2V"
+    authors:
+      - family-names: "Puzitskiy"
+        given-names: "Mikhail"
+    repository-code: "https://github.com/Mike030668/Rotation_T2I_to_T2V"
+  - type: software
+    title: "Rotation_train_Text2Image_2_task_Tex2Video"
+    authors:
+      - family-names: "Puzitskiy"
+        given-names: "Mikhail"
+    repository-code: "https://github.com/Mike030668/Rotation_train_Text2Image_2_task_Tex2Video"

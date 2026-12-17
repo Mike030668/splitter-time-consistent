@@ -1,0 +1,27 @@
+{
+  "schema": "stage-a-t053-execution-manifest-v2",
+  "authorization_policy": "EXISTING_SERVER_ZONE_POLICY_V1",
+  "config_sha256": "0b997ba5a46960af0a051a73fed1c3a6114d7bf3a029f492ac1f75215a0bfe73",
+  "train364_dev50_released": false,
+  "reserve23_released": false,
+  "reserve23_sealed": true,
+  "heldout50_released": false,
+  "excluded13_sealed": true,
+  "secondary_compatibility_profile_active": false,
+  "geofeedback_training_active": false,
+  "optional_stage3_active": false,
+  "nonce": "REPLACE_WITH_OWNER_ONE_SHOT_NONCE",
+  "owner_signoff_id": "PENDING_OWNER_SIGNOFF",
+  "pinned_script_sha256s": {
+    "t032_core": "85a5b45426ab2cd573d6d72ab1c46709f7b66d23a2add6d36b89b19efcbc2653",
+    "t044_core": "57f34e8c8ee527eb6852eff849fc66ff39666ae83aeff1438df60ac145cb78ba",
+    "t053_core_v2": "f04ee0ac05454330d10592953de6feafe3e337ba1e32eddae3c856058ba8574c",
+    "t053_runner_v2": "a0ecc6bd4d33ba20f34ed5247550274743dc6bb84cb5ac4045898008831fec66"
+  },
+  "pinned_schedule_sha256s": {
+    "seed_17": "76df380a45ce98d8b7785c8b911913d272a2d4e900a202becbc2561a577d37db",
+    "seed_42": "993586e511c7e81a0b603de92fdb5e2828eaaa900f42db031e5af651bebde98d",
+    "seed_101": "b7f19921823af8dae1abc2f1942c3934d46d4296b5ce1ec114ae39588e603edd"
+  },
+  "notes": "UNSIGNED TEMPLATE V2. Remains FAIL-CLOSED until Owner verifies config_sha256 and pinned_script_sha256s, sets train364_dev50_released=true, preserves reserve23_released=false and heldout50_released=false, and supplies a unique >=8-char one-shot nonce and owner_signoff_id."
+}

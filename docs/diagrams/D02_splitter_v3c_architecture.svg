@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="560" viewBox="0 0 1180 560">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="1180" height="560" fill="#FFFFFF"/>
+<text x="28" y="34" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#111111">D02 - Splitter V3c Architecture (d_model=256, 80-Key State Dict, Actual Tensor Dimensions)</text>
+<text x="28" y="56" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#444444">Active local_direction_head (solid) vs untrained inactive anchor_direction_head &amp; hybrid_gate (dashed)</text>
+<rect x="28" y="86" width="230" height="72" rx="8" fill="#ecf3fc" stroke="#1e4682" stroke-width="2"/>
+<text x="143" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Current &amp; Anchor Latents</text>
+<text x="143" y="126" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">z_t, z_0: [B, 1280]</text>
+<text x="143" y="144" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Linear -&gt; [B, 256] each</text>
+<rect x="28" y="178" width="230" height="86" rx="8" fill="#ecf3fc" stroke="#1e4682" stroke-width="2"/>
+<text x="143" y="200" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Capped History Buffer</text>
+<text x="143" y="218" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">H_t: [B, L&lt;=16, 1280]</text>
+<text x="143" y="236" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">+ raw 1st/2nd diffs + Fourier(p)</text>
+<text x="143" y="254" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">2x ConditionalCausalBlock -&gt; [B, 256]</text>
+<rect x="28" y="284" width="230" height="82" rx="8" fill="#ecf3fc" stroke="#1e4682" stroke-width="2"/>
+<text x="143" y="306" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">CLIP Text Hidden States</text>
+<text x="143" y="324" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">text_h: [B, 77, 1280]</text>
+<text x="143" y="342" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Cross-Attn (q=z_t+step, 8h)</text>
+<text x="143" y="360" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">FiLM(step) -&gt; [B, 256]</text>
+<rect x="28" y="386" width="230" height="72" rx="8" fill="#f6f2e6" stroke="#785014" stroke-width="2"/>
+<text x="143" y="408" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">5-Tuple Transition</text>
+<text x="143" y="426" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">(h, p_dst, p_src, p_dst, |h|)</text>
+<text x="143" y="444" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">+ |h|, sign(h) -&gt; [B,7] -&gt; [B,256]</text>
+<rect x="325" y="205" width="230" height="108" rx="8" fill="#ecf8ee" stroke="#196432" stroke-width="2"/>
+<text x="440" y="227" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Concatenation &amp; Fusion</text>
+<text x="440" y="245" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">5 streams -&gt; [B, 1280]</text>
+<text x="440" y="263" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Linear(1280-&gt;512) + GELU</text>
+<text x="440" y="281" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Linear(512-&gt;256) + LN</text>
+<text x="440" y="299" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Residual Writer MLP -&gt; [B, 256]</text>
+<line x1="258" y1="122" x2="325" y2="230" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="258" y1="221" x2="325" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="258" y1="325" x2="325" y2="275" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="258" y1="422" x2="325" y2="295" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="635" y="100" width="250" height="96" rx="8" fill="#e1f5e8" stroke="#146e32" stroke-width="2"/>
+<text x="760" y="124" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">ACTIVE: local_direction_head</text>
+<text x="760" y="142" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Linear(256 -&gt; 1280)</text>
+<text x="760" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Predicts rate v_t [B, 1280]</text>
+<text x="760" y="178" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">delta_local = h * v_t</text>
+<rect x="930" y="100" width="220" height="96" rx="8" fill="#e8f1fc" stroke="#194182" stroke-width="2"/>
+<text x="1040" y="124" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Explicit State Update</text>
+<text x="1040" y="142" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">z_{t+1} = z_t + alpha * delta_local</text>
+<text x="1040" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">alpha=1.0 (T053/T060/T061/B)</text>
+<text x="1040" y="178" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">alpha=2.0 (T059-GAIN)</text>
+<line x1="555" y1="240" x2="635" y2="148" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="595" y="188" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#333333">writer_state</text>
+<line x1="885" y1="148" x2="930" y2="148" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="907" y="142" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#333333">delta_local</text>
+<rect x="635" y="260" width="250" height="82" rx="8" fill="#f8f8f8" stroke="#8c8c8c" stroke-width="2" stroke-dasharray="7,5"/>
+<text x="760" y="286" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">INACTIVE: anchor_direction_head</text>
+<text x="760" y="304" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Linear(256 -&gt; 1280)</text>
+<text x="760" y="322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Untrained in local-only mode</text>
+<rect x="635" y="368" width="250" height="82" rx="8" fill="#f8f8f8" stroke="#8c8c8c" stroke-width="2" stroke-dasharray="7,5"/>
+<text x="760" y="394" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">INACTIVE: hybrid_gate</text>
+<text x="760" y="412" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Linear(256 -&gt; 1) + sigmoid</text>
+<text x="760" y="430" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Untrained in local-only mode</text>
+<line x1="555" y1="270" x2="635" y2="301" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="555" y1="285" x2="635" y2="409" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="28" y="520" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#444444">Params: 6,288,129 total (5,958,912 active local-only; 329,217 inactive untrained). No RoPE. Checked 80-key parity = 0.0 vs frozen T032.</text>
+</svg>

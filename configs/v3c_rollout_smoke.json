@@ -1,0 +1,18 @@
+{
+  "schema": "splitter-tc-rollout-config-v1",
+  "model": {
+    "arch_variant": "v3c",
+    "latent_dim": 1280,
+    "d_model": 256,
+    "num_heads": 8,
+    "num_trajectory_layers": 2,
+    "history_cap": 16
+  },
+  "rollout": {
+    "n_steps": 30,
+    "alpha": 1.0,
+    "seed": 42,
+    "device": "cpu",
+    "synthetic_smoke": true
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "delta_e_common_alpha2_minus_alpha1": 0.05482,
+  "generated_at_utc": "2026-12-15T17:36:51.791276+00:00",
+  "model_forwards_executed": 0,
+  "n_prompts_M": 2,
+  "orthogonal_equal_norm_baseline_M2": 0.5,
+  "prompts": [
+    "dog_grass",
+    "phoenix_monet"
+  ],
+  "rows": [
+    {
+      "condition": "arm_a_alpha1",
+      "cos_net_displacements": -0.033391,
+      "e_common": 0.484331,
+      "e_resid": 0.515669,
+      "mean_norm_sq_d": 121.086828,
+      "n_prompts_M": 2,
+      "norm_d_dog_grass": 12.763076,
+      "norm_d_phoenix_monet": 8.903794,
+      "norm_sq_mean_d": 58.646122,
+      "orthogonal_equal_norm_baseline": 0.5
+    },
+    {
+      "condition": "arm_a_alpha2",
+      "cos_net_displacements": 0.083203,
+      "e_common": 0.539151,
+      "e_resid": 0.460849,
+      "mean_norm_sq_d": 323.866613,
+      "n_prompts_M": 2,
+      "norm_d_dog_grass": 20.817835,
+      "norm_d_phoenix_monet": 14.64073,
+      "norm_sq_mean_d": 174.612952,
+      "orthogonal_equal_norm_baseline": 0.5
+    },
+    {
+      "condition": "arm_b_ref_2prompt",
+      "cos_net_displacements": 0.998587,
+      "e_common": 0.990512,
+      "e_resid": 0.009488,
+      "mean_norm_sq_d": 44078.743642,
+      "n_prompts_M": 2,
+      "norm_d_dog_grass": 228.712871,
+      "norm_d_phoenix_monet": 189.335443,
+      "norm_sq_mean_d": 43660.513163,
+      "orthogonal_equal_norm_baseline": 0.5
+    }
+  ],
+  "schema": "stc-t059-gain-matched-2prompt-e-common-v1",
+  "t059_diag_M5_orthogonal_baseline_note": "In T059-DIAG (M=5 prompts), orthogonal equal-norm baseline is 1/5=0.20 (Arm A observed 0.2287..0.2410). For M=2 prompts, orthogonal equal-norm baseline is 1/2=0.50; direct cross-M comparison is invalid without matched M."
+}

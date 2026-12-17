@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560">
+<rect width="1280" height="560" fill="#ffffff"/>
+<text x="24" y="28" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#141414">T059-DIAG-F01: Cross-Prompt State Cosine Convergence (5 Prompts x 3 Seeds, Offline Arrays)</text>
+<rect x="70" y="68" width="535" height="426" fill="none" stroke="#b4b4b4" stroke-width="1"/>
+<text x="76" y="60" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#1e1e1e">Horizon N5 (dt = 1/5)</text>
+<line x1="70" y1="494.0" x2="605" y2="494.0" stroke="#e8e8e8" stroke-width="1"/>
+<text x="62" y="498.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.00</text>
+<line x1="70" y1="392.6" x2="605" y2="392.6" stroke="#e8e8e8" stroke-width="1"/>
+<text x="62" y="396.6" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.25</text>
+<line x1="70" y1="291.1" x2="605" y2="291.1" stroke="#e8e8e8" stroke-width="1"/>
+<text x="62" y="295.1" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.50</text>
+<line x1="70" y1="189.7" x2="605" y2="189.7" stroke="#e8e8e8" stroke-width="1"/>
+<text x="62" y="193.7" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.75</text>
+<line x1="70" y1="88.3" x2="605" y2="88.3" stroke="#e8e8e8" stroke-width="1"/>
+<text x="62" y="92.3" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">1.00</text>
+<line x1="70.0" y1="68" x2="70.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="70.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.0</text>
+<line x1="177.0" y1="68" x2="177.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="177.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.2</text>
+<line x1="284.0" y1="68" x2="284.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="284.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.4</text>
+<line x1="391.0" y1="68" x2="391.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="391.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.6</text>
+<line x1="498.0" y1="68" x2="498.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="498.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.8</text>
+<line x1="605.0" y1="68" x2="605.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="605.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">1.0</text>
+<text x="337" y="536" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#282828">Native Progress p</text>
+<polyline fill="none" stroke="#1f77b4" stroke-width="1" stroke-opacity="0.35" points="70.0,337.9 177.0,336.3 284.0,338.1 391.0,336.4 498.0,333.4 605.0,333.5"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="1" stroke-opacity="0.35" points="70.0,337.9 177.0,337.1 284.0,335.2 391.0,336.3 498.0,335.5 605.0,334.9"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="1" stroke-opacity="0.35" points="70.0,337.9 177.0,335.2 284.0,337.1 391.0,336.2 498.0,338.9 605.0,338.7"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="3" stroke-opacity="1.00" points="70.0,337.9 177.0,336.2 284.0,336.8 391.0,336.3 498.0,335.9 605.0,335.7"/>
+<circle cx="70.0" cy="337.9" r="3.5" fill="#1f77b4"/>
+<circle cx="177.0" cy="336.2" r="3.5" fill="#1f77b4"/>
+<circle cx="284.0" cy="336.8" r="3.5" fill="#1f77b4"/>
+<circle cx="391.0" cy="336.3" r="3.5" fill="#1f77b4"/>
+<circle cx="498.0" cy="335.9" r="3.5" fill="#1f77b4"/>
+<circle cx="605.0" cy="335.7" r="3.5" fill="#1f77b4"/>
+<polyline fill="none" stroke="#d62728" stroke-width="1" stroke-opacity="0.35" points="70.0,337.9 177.0,323.9 284.0,300.3 391.0,299.7 498.0,294.9 605.0,289.6"/>
+<polyline fill="none" stroke="#d62728" stroke-width="1" stroke-opacity="0.35" points="70.0,337.9 177.0,335.1 284.0,312.4 391.0,315.7 498.0,288.2 605.0,281.9"/>
+<polyline fill="none" stroke="#d62728" stroke-width="1" stroke-opacity="0.35" points="70.0,337.9 177.0,329.4 284.0,298.9 391.0,307.8 498.0,281.6 605.0,288.5"/>
+<polyline fill="none" stroke="#d62728" stroke-width="3" stroke-opacity="1.00" points="70.0,337.9 177.0,329.5 284.0,303.9 391.0,307.7 498.0,288.2 605.0,286.7"/>
+<circle cx="70.0" cy="337.9" r="3.5" fill="#d62728"/>
+<circle cx="177.0" cy="329.5" r="3.5" fill="#d62728"/>
+<circle cx="284.0" cy="303.9" r="3.5" fill="#d62728"/>
+<circle cx="391.0" cy="307.7" r="3.5" fill="#d62728"/>
+<circle cx="498.0" cy="288.2" r="3.5" fill="#d62728"/>
+<circle cx="605.0" cy="286.7" r="3.5" fill="#d62728"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="1" stroke-opacity="0.35" points="70.0,337.9 177.0,322.0 284.0,289.0 391.0,263.6 498.0,240.1 605.0,219.2"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="1" stroke-opacity="0.35" points="70.0,337.9 177.0,324.4 284.0,281.5 391.0,250.5 498.0,216.2 605.0,192.7"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="1" stroke-opacity="0.35" points="70.0,337.9 177.0,321.2 284.0,271.2 391.0,247.7 498.0,207.4 605.0,196.4"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="3" stroke-opacity="1.00" points="70.0,337.9 177.0,322.5 284.0,280.5 391.0,253.9 498.0,221.3 605.0,202.8"/>
+<circle cx="70.0" cy="337.9" r="3.5" fill="#ff7f0e"/>
+<circle cx="177.0" cy="322.5" r="3.5" fill="#ff7f0e"/>
+<circle cx="284.0" cy="280.5" r="3.5" fill="#ff7f0e"/>
+<circle cx="391.0" cy="253.9" r="3.5" fill="#ff7f0e"/>
+<circle cx="498.0" cy="221.3" r="3.5" fill="#ff7f0e"/>
+<circle cx="605.0" cy="202.8" r="3.5" fill="#ff7f0e"/>
+<rect x="389" y="414" width="206" height="68" fill="#fcfcfc" stroke="#c8c8c8" stroke-width="1"/>
+<line x1="395" y1="424" x2="413" y2="424" stroke="#1f77b4" stroke-width="3"/>
+<text x="419" y="428" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#1e1e1e">Arm A (sl1_local)</text>
+<line x1="395" y1="444" x2="413" y2="444" stroke="#d62728" stroke-width="3"/>
+<text x="419" y="448" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#1e1e1e">Arm B (sl1_dir_mag)</text>
+<line x1="395" y1="464" x2="413" y2="464" stroke="#ff7f0e" stroke-width="3"/>
+<text x="419" y="468" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#1e1e1e">Arm C (T057-SAD)</text>
+<rect x="675" y="68" width="535" height="426" fill="none" stroke="#b4b4b4" stroke-width="1"/>
+<text x="681" y="60" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#1e1e1e">Horizon N30 (dt = 1/30)</text>
+<line x1="675" y1="494.0" x2="1210" y2="494.0" stroke="#e8e8e8" stroke-width="1"/>
+<text x="667" y="498.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.00</text>
+<line x1="675" y1="392.6" x2="1210" y2="392.6" stroke="#e8e8e8" stroke-width="1"/>
+<text x="667" y="396.6" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.25</text>
+<line x1="675" y1="291.1" x2="1210" y2="291.1" stroke="#e8e8e8" stroke-width="1"/>
+<text x="667" y="295.1" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.50</text>
+<line x1="675" y1="189.7" x2="1210" y2="189.7" stroke="#e8e8e8" stroke-width="1"/>
+<text x="667" y="193.7" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.75</text>
+<line x1="675" y1="88.3" x2="1210" y2="88.3" stroke="#e8e8e8" stroke-width="1"/>
+<text x="667" y="92.3" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">1.00</text>
+<line x1="675.0" y1="68" x2="675.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="675.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.0</text>
+<line x1="782.0" y1="68" x2="782.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="782.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.2</text>
+<line x1="889.0" y1="68" x2="889.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="889.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.4</text>
+<line x1="996.0" y1="68" x2="996.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="996.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.6</text>
+<line x1="1103.0" y1="68" x2="1103.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="1103.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">0.8</text>
+<line x1="1210.0" y1="68" x2="1210.0" y2="494" stroke="#eeeeee" stroke-width="1"/>
+<text x="1210.0" y="512" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#464646">1.0</text>
+<text x="942" y="536" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#282828">Native Progress p</text>
+<polyline fill="none" stroke="#1f77b4" stroke-width="1" stroke-opacity="0.35" points="675.0,337.9 782.0,337.2 889.0,337.4 996.0,337.2 1103.0,335.0 1210.0,334.2"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="1" stroke-opacity="0.35" points="675.0,337.9 782.0,336.2 889.0,334.5 996.0,334.4 1103.0,334.3 1210.0,333.6"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="1" stroke-opacity="0.35" points="675.0,337.9 782.0,335.5 889.0,335.3 996.0,336.2 1103.0,338.8 1210.0,339.4"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="3" stroke-opacity="1.00" points="675.0,337.9 782.0,336.3 889.0,335.7 996.0,335.9 1103.0,336.1 1210.0,335.7"/>
+<circle cx="675.0" cy="337.9" r="3.5" fill="#1f77b4"/>
+<circle cx="782.0" cy="336.3" r="3.5" fill="#1f77b4"/>
+<circle cx="889.0" cy="335.7" r="3.5" fill="#1f77b4"/>
+<circle cx="996.0" cy="335.9" r="3.5" fill="#1f77b4"/>
+<circle cx="1103.0" cy="336.1" r="3.5" fill="#1f77b4"/>
+<circle cx="1210.0" cy="335.7" r="3.5" fill="#1f77b4"/>
+<polyline fill="none" stroke="#d62728" stroke-width="1" stroke-opacity="0.35" points="675.0,337.9 782.0,206.7 889.0,135.8 996.0,113.8 1103.0,105.6 1210.0,101.7"/>
+<polyline fill="none" stroke="#d62728" stroke-width="1" stroke-opacity="0.35" points="675.0,337.9 782.0,198.8 889.0,128.0 996.0,108.4 1103.0,101.3 1210.0,98.0"/>
+<polyline fill="none" stroke="#d62728" stroke-width="1" stroke-opacity="0.35" points="675.0,337.9 782.0,190.4 889.0,127.5 996.0,109.6 1103.0,102.5 1210.0,99.0"/>
+<polyline fill="none" stroke="#d62728" stroke-width="3" stroke-opacity="1.00" points="675.0,337.9 782.0,198.6 889.0,130.4 996.0,110.6 1103.0,103.1 1210.0,99.5"/>
+<circle cx="675.0" cy="337.9" r="3.5" fill="#d62728"/>
+<circle cx="782.0" cy="198.6" r="3.5" fill="#d62728"/>
+<circle cx="889.0" cy="130.4" r="3.5" fill="#d62728"/>
+<circle cx="996.0" cy="110.6" r="3.5" fill="#d62728"/>
+<circle cx="1103.0" cy="103.1" r="3.5" fill="#d62728"/>
+<circle cx="1210.0" cy="99.5" r="3.5" fill="#d62728"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="1" stroke-opacity="0.35" points="675.0,337.9 782.0,275.4 889.0,194.6 996.0,152.0 1103.0,132.9 1210.0,124.4"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="1" stroke-opacity="0.35" points="675.0,337.9 782.0,275.6 889.0,191.4 996.0,147.1 1103.0,126.3 1210.0,115.7"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="1" stroke-opacity="0.35" points="675.0,337.9 782.0,279.4 889.0,199.8 996.0,154.8 1103.0,132.5 1210.0,120.3"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="3" stroke-opacity="1.00" points="675.0,337.9 782.0,276.8 889.0,195.3 996.0,151.3 1103.0,130.6 1210.0,120.1"/>
+<circle cx="675.0" cy="337.9" r="3.5" fill="#ff7f0e"/>
+<circle cx="782.0" cy="276.8" r="3.5" fill="#ff7f0e"/>
+<circle cx="889.0" cy="195.3" r="3.5" fill="#ff7f0e"/>
+<circle cx="996.0" cy="151.3" r="3.5" fill="#ff7f0e"/>
+<circle cx="1103.0" cy="130.6" r="3.5" fill="#ff7f0e"/>
+<circle cx="1210.0" cy="120.1" r="3.5" fill="#ff7f0e"/>
+<rect x="994" y="414" width="206" height="68" fill="#fcfcfc" stroke="#c8c8c8" stroke-width="1"/>
+<line x1="1000" y1="424" x2="1018" y2="424" stroke="#1f77b4" stroke-width="3"/>
+<text x="1024" y="428" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#1e1e1e">Arm A (sl1_local)</text>
+<line x1="1000" y1="444" x2="1018" y2="444" stroke="#d62728" stroke-width="3"/>
+<text x="1024" y="448" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#1e1e1e">Arm B (sl1_dir_mag)</text>
+<line x1="1000" y1="464" x2="1018" y2="464" stroke="#ff7f0e" stroke-width="3"/>
+<text x="1024" y="468" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#1e1e1e">Arm C (T057-SAD)</text>
+</svg>

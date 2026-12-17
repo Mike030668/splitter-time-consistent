@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="1120" height="430" fill="#FFFFFF"/>
+<text x="28" y="34" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#111111">D05 - Closed-Loop Recursive Rollout (p in [0, 1]) &amp; Anchor-Preserving History Cap (L &lt;= 16)</text>
+<text x="28" y="56" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#444444">Causal state integration with exact anchor retention at index 0 after step 16 (evicting oldest intermediate state z_1, z_2, ...)</text>
+<rect x="28" y="95" width="210" height="100" rx="8" fill="#e8f1fc" stroke="#194182" stroke-width="2"/>
+<text x="133" y="121" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">State at Step k</text>
+<text x="133" y="139" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">z_k [1, 1280]</text>
+<text x="133" y="157" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">p_cur = k / N</text>
+<text x="133" y="175" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">p_next = (k+1) / N</text>
+<rect x="295" y="95" width="255" height="100" rx="8" fill="#e4f5ea" stroke="#146e32" stroke-width="2"/>
+<text x="422" y="121" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Splitter V3c (mode=&#x27;local&#x27;)</text>
+<text x="422" y="139" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Inputs: z_0, z_k, H_k, text_h,</text>
+<text x="422" y="157" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">c5 = (1/N, p_next, p_cur, p_next, 1/N)</text>
+<text x="422" y="175" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Output: delta_k = (1/N) * v_k</text>
+<rect x="610" y="95" width="225" height="100" rx="8" fill="#f6f2e6" stroke="#785014" stroke-width="2"/>
+<text x="722" y="121" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Integrator (No Clipping)</text>
+<text x="722" y="139" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">z_{k+1} = z_k + alpha * delta_k</text>
+<text x="722" y="157" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">FP32/FP16 finite screen</text>
+<text x="722" y="175" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">||z||_2 &lt; 120.0 bound</text>
+<rect x="890" y="95" width="200" height="100" rx="8" fill="#e8f1fc" stroke="#194182" stroke-width="2"/>
+<text x="990" y="121" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Next State z_{k+1}</text>
+<text x="990" y="139" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Appended to H_{k+1}</text>
+<text x="990" y="157" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Fed back causally</text>
+<text x="990" y="175" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">to step k+1</text>
+<line x1="238" y1="145" x2="295" y2="145" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="550" y1="145" x2="610" y2="145" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="835" y1="145" x2="890" y2="145" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="28" y="245" width="1062" height="112" rx="8" fill="#f5f7fa" stroke="#3c465a" stroke-width="2"/>
+<text x="559" y="277" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Anchor-Preserving History Cap Buffer (history_cap = 16)</text>
+<text x="559" y="295" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Steps k = 0..14 (L &lt;= 16):  H_k = [ z_0,  z_1,  z_2,  ...,  z_k ]  (all states retained)</text>
+<text x="559" y="313" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Steps k &gt;= 15   (L == 16):  H_k = [ z_0,  z_{k-14},  z_{k-13},  ...,  z_k ]  (index 0 ALWAYS preserves anchor z_0; oldest intermediate evicted)</text>
+<text x="559" y="331" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Empirical T056 eviction control: step-17 eviction alters delta_local by &lt;= 1.50% (Arm A) and &lt;= 0.55% (Arm B).</text>
+<line x1="990" y1="195" x2="990" y2="245" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="130" y1="245" x2="130" y2="195" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="130" y="214" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#333333">H_k</text>
+<text x="28" y="400" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#444444">Structural zero-step identity: h = 0 =&gt; delta_local = 0 for finite rate output (distinct from closed-loop recursive stability).</text>
+</svg>

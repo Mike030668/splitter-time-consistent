@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "splitter-time-consistent"
+version = "3.0.0"
+description = "Operator Field Learning (OFL) and Splitter V3c: decoder-free learning of explicit step-scaled latent increments for frozen generative models"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Mikhail Puzitskiy"}
+]
+requires-python = ">=3.12"
+keywords = ["operator-field-learning", "splitter", "latent-dynamics", "kandinsky-2-2", "generative-models", "reproducibility"]
+dependencies = [
+  "torch>=2.4.0",
+  "numpy>=1.26.0",
+  "pillow>=10.0.0",
+  "safetensors>=0.4.0",
+]
+
+[project.optional-dependencies]
+gpu = [
+  "diffusers>=0.30.0",
+  "transformers>=4.44.0",
+  "accelerate>=0.33.0",
+]
+hf = [
+  "huggingface-hub>=0.25.0",
+  "safetensors>=0.4.0",
+]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+splitter-tc = "splitter_tc.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Mike030668/splitter-time-consistent"
+HistoricalReference = "https://github.com/Mike030668/Rotation_T2I_to_T2V"
+
+[tool.setuptools.packages.find]
+where = ["src"]

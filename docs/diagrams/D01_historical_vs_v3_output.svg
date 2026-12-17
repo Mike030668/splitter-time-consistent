@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="1100" height="420" fill="#FFFFFF"/>
+<text x="28" y="34" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#111111">D01 - Historical Article 2 Absolute Output vs Article 3 (Splitter V3c) Explicit Step-Scaled Increment</text>
+<text x="28" y="56" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#444444">Architectural lineage comparison (provenance distinction; not a matched comparative superiority claim)</text>
+<rect x="30" y="88" width="490" height="270" rx="8" fill="#f6f6f6" stroke="#5a5a5a" stroke-width="2"/>
+<text x="275" y="172" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Historical Article 2 (DualBranchSpliter / Rotation_T2I_to_T2V)</text>
+<text x="275" y="190" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111"></text>
+<text x="275" y="208" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Input: z_cur [B,1280] + text_h [B,77,1280] + step</text>
+<text x="275" y="226" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Output: Absolute next state z_hat_{t+1} [B,1280]</text>
+<text x="275" y="244" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Supervision: Change-supervised loss on (z_hat_{t+1} - z_t)</text>
+<text x="275" y="262" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">No explicit step-size factor h in output parameterization</text>
+<text x="275" y="280" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">No zero-step identity guarantee (delta != 0 when h = 0)</text>
+<rect x="580" y="88" width="490" height="270" rx="8" fill="#e8f1fc" stroke="#194182" stroke-width="2"/>
+<text x="825" y="172" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Article 3 - Splitter V3c (OFL Explicit Local Increment)</text>
+<text x="825" y="190" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111"></text>
+<text x="825" y="208" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Input: anchor z_0, current z_t, capped history H_t (&lt;=16),</text>
+<text x="825" y="226" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">       text_h [B,77,1280], 5-tuple transition (h, p_dst, p_src, p_dst, |h|)</text>
+<text x="825" y="244" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Active Head: rate v_t = f_theta(...) [B,1280]</text>
+<text x="825" y="262" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Explicit Step Scaling: delta_t = h * v_t  (exact 0 when h = 0)</text>
+<text x="825" y="280" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111111">Update: z_{t+1} = z_t + alpha * delta_t  (alpha = 1.0 canonical)</text>
+<line x1="520" y1="223" x2="580" y2="223" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="550" y="217" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#333333">V3 reformulation</text>
+<text x="30" y="392" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#444444">Note: Normalized progress p in [0, 1] is not physical clock time; inactive V3c heads (anchor/hybrid) are untrained in canonical local-only runs.</text>
+</svg>

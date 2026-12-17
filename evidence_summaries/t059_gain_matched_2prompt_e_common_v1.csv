@@ -1,0 +1,4 @@
+condition,n_prompts_M,orthogonal_equal_norm_baseline,norm_d_dog_grass,norm_d_phoenix_monet,cos_net_displacements,norm_sq_mean_d,mean_norm_sq_d,e_common,e_resid
+arm_a_alpha1,2,0.5,12.763076,8.903794,-0.033391,58.646122,121.086828,0.484331,0.515669
+arm_a_alpha2,2,0.5,20.817835,14.64073,0.083203,174.612952,323.866613,0.539151,0.460849
+arm_b_ref_2prompt,2,0.5,228.712871,189.335443,0.998587,43660.513163,44078.743642,0.990512,0.009488

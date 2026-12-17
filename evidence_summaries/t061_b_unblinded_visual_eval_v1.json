@@ -1,0 +1,291 @@
+{
+  "axis_scored_denominators": {
+    "action_coherence": {
+      "na": 0,
+      "scored": 8
+    },
+    "artifacts_severity": {
+      "na": 0,
+      "scored": 8
+    },
+    "event_continuity": {
+      "na": 0,
+      "scored": 8
+    },
+    "frame_to_frame_discontinuities": {
+      "na": 0,
+      "scored": 8
+    },
+    "interaction_plausibility": {
+      "na": 8,
+      "scored": 0
+    },
+    "motion_activity": {
+      "na": 0,
+      "scored": 8
+    },
+    "relevant_property_retention": {
+      "na": 0,
+      "scored": 8
+    }
+  },
+  "blind_key_sha256": "589f007a9c42702f7450a52d408917bcdf58d593603558008071acf09c5e51dd",
+  "blind_ratings_sha256": "a99272c99d265ec8fca00abafde9fb7c7bc992ac7a9fe413243a24c5d0cfb484",
+  "blinding_intact": true,
+  "generated_at_utc": "2026-12-16T11:26:39.243456+00:00",
+  "neural_vs_control_summary": {
+    "colored_cube": {
+      "control_count": 1,
+      "control_verified_static": true,
+      "neural_apparent_object_motion_ambiguous": 0,
+      "neural_apparent_object_motion_no": 3,
+      "neural_apparent_object_motion_yes": 0,
+      "neural_requested_action_matched": 0,
+      "neural_requested_action_not_established": 3,
+      "neural_total": 3,
+      "neural_visible_image_change": 3
+    },
+    "patterned_sphere": {
+      "control_count": 1,
+      "control_verified_static": true,
+      "neural_apparent_object_motion_ambiguous": 2,
+      "neural_apparent_object_motion_no": 1,
+      "neural_apparent_object_motion_yes": 0,
+      "neural_requested_action_matched": 0,
+      "neural_requested_action_not_established": 3,
+      "neural_total": 3,
+      "neural_visible_image_change": 3
+    }
+  },
+  "no_aggregate_score": true,
+  "rubric_parity_source": "stage-a-t058-vis-blind-rubric-template-v2",
+  "schema": "stc-t061-b-unblinded-visual-eval-v1",
+  "schema_validator_note": "Schema validation checks structure (7 verbatim T058 axes on integer 0-4 + 5 visual distinction fields), not semantic validity.",
+  "schema_validator_passed": true,
+  "single_rater_no_consensus_claim": true,
+  "unblinded_ratings": [
+    {
+      "ambiguity_notes": "No left-to-right translation occurs; the sphere stays horizontally centered. While the retreat of the upper-left red stripe superficially resembles slight in-place rotation, red patches flicker back in at f10-f15 and f20 and then dissolve into blank white without coherent rigid transport of surface landmarks.",
+      "apparent_object_motion": "AMBIGUOUS",
+      "arm_tag": "scratch_42",
+      "blind_code": "B1_SEQ_01",
+      "factual_notes": "Across f00..f21 the centered sphere undergoes slight scale drift while its upper-left red diagonal stripe recedes, flickers briefly at f10, f11-f15, and f20, and disappears into solid white. From f22..f30 the sphere remains nearly static with a solid white upper-left hemisphere and a static lower-right black-and-red checkered band.",
+      "fps": 10.0,
+      "horizon": "n30",
+      "is_reference_control": false,
+      "motion_character": [
+        "pattern_or_color_morph_without_rigid_motion",
+        "pure_scale_or_framing_drift",
+        "AMBIGUOUS"
+      ],
+      "native_frame_count": 31,
+      "requested_action_match": "NOT_ESTABLISHED",
+      "scenario_id": "patterned_sphere",
+      "scores": {
+        "action_coherence": 1,
+        "artifacts_severity": 3,
+        "event_continuity": 2,
+        "frame_to_frame_discontinuities": 2,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 2,
+        "relevant_property_retention": 2
+      },
+      "structural_preservation": "Spherical silhouette and plain studio tabletop/background remain intact, but surface checkered landmarks are not rigidly preserved: the upper-left red stripe flickers (f10, f11-f15, f20) and dissolves into blank white over the upper ~60% of the sphere by f21-f30, while the sphere shrinks slightly around f12-f18 and re-expands slightly by f24-f30.",
+      "visible_image_change": true
+    },
+    {
+      "ambiguity_notes": "No left-to-right translation or rigid rolling is established; the sphere stays centered while shrinking slightly, and all surface changes are non-rigid pattern morphs with abrupt discontinuities at f12->f13 and f26->f27.",
+      "apparent_object_motion": "NO",
+      "arm_tag": "frozen_a42",
+      "blind_code": "B1_SEQ_02",
+      "factual_notes": "The centered sphere gradually shrinks as its diagonal red/black pattern fades on the upper left (f00..f12), abruptly reappears and shifts (f13..f26), and then jumps at f27 to an orthogonal blocky grid pattern. Concurrently, the smooth gray tabletop develops horizontal streaks (f18..f26) before switching to a dark mesh texture at f27..f30.",
+      "fps": 10.0,
+      "horizon": "n30",
+      "is_reference_control": false,
+      "motion_character": [
+        "pattern_or_color_morph_without_rigid_motion",
+        "pure_scale_or_framing_drift"
+      ],
+      "native_frame_count": 31,
+      "requested_action_match": "NOT_ESTABLISHED",
+      "scenario_id": "patterned_sphere",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 2,
+        "event_continuity": 1,
+        "frame_to_frame_discontinuities": 1,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 2,
+        "relevant_property_retention": 1
+      },
+      "structural_preservation": "Spherical silhouette remains centered but shrinks noticeably from f00 to f30; surface landmarks are not preserved, switching from diagonal checkered stripes (f00-f26) to an unrelated orthogonal blocky red-white-black grid (f27-f30), while the plain matte tabletop morphs into brushed streaks (f18-f26) and a dark textured mesh (f27-f30).",
+      "visible_image_change": true
+    },
+    {
+      "ambiguity_notes": "No visual change, rotation, or left-to-right translation occurs across f00..f30; the sequence is completely frozen.",
+      "apparent_object_motion": "NO",
+      "arm_tag": "static_hold",
+      "blind_code": "B1_SEQ_03",
+      "factual_notes": "All 31 native frames (f00..f30) are visually identical, showing a completely static centered checkered sphere on a light gray tabletop against a dark background.",
+      "fps": 10.0,
+      "horizon": "n30",
+      "is_reference_control": true,
+      "motion_character": [
+        "static_frozen"
+      ],
+      "native_frame_count": 31,
+      "requested_action_match": "NOT_ESTABLISHED",
+      "scenario_id": "patterned_sphere",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 4,
+        "event_continuity": 0,
+        "frame_to_frame_discontinuities": 4,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 0,
+        "relevant_property_retention": 3
+      },
+      "structural_preservation": "Sphere silhouette, bold black-and-red diagonal checkered landmarks, shadow, reflection, and studio background remain completely identical and static across all 31 frames.",
+      "visible_image_change": false
+    },
+    {
+      "ambiguity_notes": "No left-to-right translation occurs; the sphere stays horizontally centered. Gradual retreat of the upper-left stripe and slight shifting of the lower-right band only ambiguously suggest partial rotation, because landmarks fade/disappear into blank white and briefly reverse around f12-f15 rather than rolling rigidly.",
+      "apparent_object_motion": "AMBIGUOUS",
+      "arm_tag": "ft_42",
+      "blind_code": "B1_SEQ_04",
+      "factual_notes": "The centered sphere remains in place across f00..f30 while its upper-left red diagonal stripe gradually retreats (with mild widening around f12..f15) and disappears into solid white by f18. From f18..f30 the lower-right red-and-black checkered band shifts and morphs subtly as light horizontal streaking appears on the tabletop.",
+      "fps": 10.0,
+      "horizon": "n30",
+      "is_reference_control": false,
+      "motion_character": [
+        "pattern_or_color_morph_without_rigid_motion",
+        "AMBIGUOUS"
+      ],
+      "native_frame_count": 31,
+      "requested_action_match": "NOT_ESTABLISHED",
+      "scenario_id": "patterned_sphere",
+      "scores": {
+        "action_coherence": 1,
+        "artifacts_severity": 3,
+        "event_continuity": 2,
+        "frame_to_frame_discontinuities": 3,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 2,
+        "relevant_property_retention": 2
+      },
+      "structural_preservation": "Sphere silhouette, scale, and dark studio background remain stable and centered, with subtle horizontal streaking appearing on the tabletop from f12..f30; surface checkered landmarks are not rigidly preserved as the upper-left red stripe recedes, slightly widens again around f12-f15, and vanishes into blank white by f18-f30.",
+      "visible_image_change": true
+    },
+    {
+      "ambiguity_notes": "No translation or rigid rotation occurs; the cube remains fixed in orientation and position, exhibiting only slight framing/scale drift (f00..f18) and an abrupt top-face color change from yellow to red-orange at f29..f30.",
+      "apparent_object_motion": "NO",
+      "arm_tag": "ft_42",
+      "blind_code": "B2_SEQ_01",
+      "factual_notes": "From f00..f28 the yellow-and-blue cube remains stationary in orientation and position with only a slight apparent scale increase in the first half. At f29..f30 the top face abruptly changes color from yellow-orange to bright red-orange while all edges and perspective stay fixed.",
+      "fps": 10.0,
+      "horizon": "n30",
+      "is_reference_control": false,
+      "motion_character": [
+        "pure_scale_or_framing_drift",
+        "pattern_or_color_morph_without_rigid_motion"
+      ],
+      "native_frame_count": 31,
+      "requested_action_match": "NOT_ESTABLISHED",
+      "scenario_id": "colored_cube",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 3,
+        "event_continuity": 1,
+        "frame_to_frame_discontinuities": 2,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 1,
+        "relevant_property_retention": 2
+      },
+      "structural_preservation": "Cube silhouette, sharp edges, perspective, orientation, and blue-lit studio background remain fixed except for a slight scale expansion between f00 and f18; face-color identity breaks abruptly at f29-f30 when the yellow top face turns red-orange without any geometric rotation.",
+      "visible_image_change": true
+    },
+    {
+      "ambiguity_notes": "No visual change, translation, or rotation occurs across f00..f30; the sequence is completely frozen.",
+      "apparent_object_motion": "NO",
+      "arm_tag": "static_hold",
+      "blind_code": "B2_SEQ_02",
+      "factual_notes": "All 31 native frames (f00..f30) are visually identical, showing a stationary sharp-edged yellow-and-blue cube on a blue-lit tabletop.",
+      "fps": 10.0,
+      "horizon": "n30",
+      "is_reference_control": true,
+      "motion_character": [
+        "static_frozen"
+      ],
+      "native_frame_count": 31,
+      "requested_action_match": "NOT_ESTABLISHED",
+      "scenario_id": "colored_cube",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 4,
+        "event_continuity": 0,
+        "frame_to_frame_discontinuities": 4,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 0,
+        "relevant_property_retention": 2
+      },
+      "structural_preservation": "Cube edges, perspective, yellow top/left faces, blue right face with triangular shading, and blue-lit tabletop/background remain completely identical and static across all 31 frames.",
+      "visible_image_change": false
+    },
+    {
+      "ambiguity_notes": "No translation or rigid rotation occurs; the cube geometry stays locked in place while only face colors, right-face shading, and background brightness change.",
+      "apparent_object_motion": "NO",
+      "arm_tag": "frozen_a42",
+      "blind_code": "B2_SEQ_03",
+      "factual_notes": "While the cube remains stationary across f00..f30, the background darkens slightly and the top face turns red-orange during f13..f16. At f17 the top face abruptly snaps to a split yellow/cyan pattern and the blue right face loses its triangular shading, remaining frozen thereafter through f30.",
+      "fps": 10.0,
+      "horizon": "n30",
+      "is_reference_control": false,
+      "motion_character": [
+        "pattern_or_color_morph_without_rigid_motion",
+        "lighting_or_specular_drift"
+      ],
+      "native_frame_count": 31,
+      "requested_action_match": "NOT_ESTABLISHED",
+      "scenario_id": "colored_cube",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 3,
+        "event_continuity": 1,
+        "frame_to_frame_discontinuities": 1,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 1,
+        "relevant_property_retention": 1
+      },
+      "structural_preservation": "Cube silhouette, sharp edges, perspective, and tabletop placement remain fixed with zero rotation or translation, but face-color identity breaks: the top face shifts to red-orange (f13-f16) and then abruptly splits diagonally into yellow and cyan-blue (f17-f30) while the right-face triangular shading vanishes and the background darkens.",
+      "visible_image_change": true
+    },
+    {
+      "ambiguity_notes": "No translation or rigid rotation occurs; all dramatic visual changes are non-rigid face-color morphs and abrupt color jumps on a stationary cube.",
+      "apparent_object_motion": "NO",
+      "arm_tag": "scratch_42",
+      "blind_code": "B2_SEQ_04",
+      "factual_notes": "On a completely stationary cube, the top face turns red-orange (f03..f06) before snapping to split yellow/cyan at f07, while the background darkens. Starting at f12, red color regions abruptly appear and morph through diagonal, rectangular, and jagged chevron shapes across the yellow left face before filling it solid red at f27..f30.",
+      "fps": 10.0,
+      "horizon": "n30",
+      "is_reference_control": false,
+      "motion_character": [
+        "pattern_or_color_morph_without_rigid_motion",
+        "lighting_or_specular_drift"
+      ],
+      "native_frame_count": 31,
+      "requested_action_match": "NOT_ESTABLISHED",
+      "scenario_id": "colored_cube",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 2,
+        "event_continuity": 1,
+        "frame_to_frame_discontinuities": 1,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 2,
+        "relevant_property_retention": 1
+      },
+      "structural_preservation": "Outer cube silhouette, vertices, perspective, and tabletop position remain completely fixed with zero rigid rotation or translation, while face-color identity severely breaks down across f00..f30 via non-rigid color morphing on the top and left faces and background darkening.",
+      "visible_image_change": true
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "axis_denominators": {
+    "action_coherence": {
+      "na_n": 0,
+      "scored_n": 12,
+      "total_sequences": 12
+    },
+    "artifacts_severity": {
+      "na_n": 0,
+      "scored_n": 12,
+      "total_sequences": 12
+    },
+    "event_continuity": {
+      "na_n": 0,
+      "scored_n": 12,
+      "total_sequences": 12
+    },
+    "frame_to_frame_discontinuities": {
+      "na_n": 0,
+      "scored_n": 12,
+      "total_sequences": 12
+    },
+    "interaction_plausibility": {
+      "na_n": 7,
+      "scored_n": 5,
+      "total_sequences": 12
+    },
+    "motion_activity": {
+      "na_n": 0,
+      "scored_n": 12,
+      "total_sequences": 12
+    },
+    "relevant_property_retention": {
+      "na_n": 0,
+      "scored_n": 12,
+      "total_sequences": 12
+    }
+  },
+  "no_aggregate_score": true,
+  "rater_id": "blind_ai_rater_v2_single",
+  "retain_all_failures_and_blocked_in_denominator": true,
+  "schema": "stage-a-t058-vis-unblinded-analysis-v2",
+  "sequences": [
+    {
+      "arm_tag": "arm_b",
+      "blind_code": "P1_SEQ_01",
+      "fps": 2.0,
+      "horizon": "n5",
+      "native_frame_count": 6,
+      "notes": "N5 (6 frames). Abrupt visual jump from ord=0 to ord=1: cool daylight lush green grass, dark bushes, and red-collared dog shift to warm golden-hour sunset lighting, dry golden grass, sunlit tree trunks, and a slightly altered collarless golden dog. From ord=1 to ord=5, the dog runs mostly in place with coherent but modest paw, ear, and head-angle shifts; visually clean with mild warm color drift.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 16.5141,
+        "anchor_final_l1_rgb": 36.5785,
+        "is_exact_static_zero_diff": false
+      },
+      "prompt_id": "dog_grass",
+      "role": "dynamic_comparator_n5",
+      "scores": {
+        "action_coherence": 2,
+        "artifacts_severity": 3,
+        "event_continuity": 2,
+        "frame_to_frame_discontinuities": 2,
+        "interaction_plausibility": 3,
+        "motion_activity": 2,
+        "relevant_property_retention": 3
+      }
+    },
+    {
+      "arm_tag": "arm_b",
+      "blind_code": "P1_SEQ_02",
+      "fps": 10.0,
+      "horizon": "n30",
+      "native_frame_count": 31,
+      "notes": "N30 (31 frames). Severe semantic collapse. Starts as dog on green grass (ord=0), shifts to warm golden lighting (ord=1..6), develops vertical panel tiling lines and heavy orange/sepia color blowup (ord=7..9), and completely morphs into vertical-tiled sepia portraits of a smiling human woman (ord=10..30) with flickering side-panel faces and garbled spurious text in the bottom-right corner.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 11.7994,
+        "anchor_final_l1_rgb": 55.0923,
+        "is_exact_static_zero_diff": false
+      },
+      "prompt_id": "dog_grass",
+      "role": "explicit_negative_control_n30",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 0,
+        "event_continuity": 0,
+        "frame_to_frame_discontinuities": 1,
+        "interaction_plausibility": 0,
+        "motion_activity": 1,
+        "relevant_property_retention": 0
+      }
+    },
+    {
+      "arm_tag": "static_anchor",
+      "blind_code": "P1_SEQ_03",
+      "fps": 10.0,
+      "horizon": "n30",
+      "native_frame_count": 31,
+      "notes": "N30 (31 frames). Completely static/frozen across all 31 frames. The dog's pose, ears, collar, paws, grass, and dark foliage background remain visually identical from ord=0 to ord=30. Clean and artifact-free, but exhibits zero motion or running progression.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 0.0,
+        "anchor_final_l1_rgb": 0.0,
+        "is_exact_static_zero_diff": true
+      },
+      "prompt_id": "dog_grass",
+      "role": "static_anchor_repeat_control_n30",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 4,
+        "event_continuity": 1,
+        "frame_to_frame_discontinuities": 4,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 0,
+        "relevant_property_retention": 3
+      }
+    },
+    {
+      "arm_tag": "static_anchor",
+      "blind_code": "P1_SEQ_04",
+      "fps": 2.0,
+      "horizon": "n5",
+      "native_frame_count": 6,
+      "notes": "N5 (6 frames). Completely static/frozen across all 6 frames. The dog, collar, grass, and background are visually identical from ord=0 to ord=5. Clean and artifact-free, with zero motion or action progression.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 0.0,
+        "anchor_final_l1_rgb": 0.0,
+        "is_exact_static_zero_diff": true
+      },
+      "prompt_id": "dog_grass",
+      "role": "static_anchor_repeat_control_n5",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 4,
+        "event_continuity": 1,
+        "frame_to_frame_discontinuities": 4,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 0,
+        "relevant_property_retention": 3
+      }
+    },
+    {
+      "arm_tag": "arm_a",
+      "blind_code": "P1_SEQ_05",
+      "fps": 10.0,
+      "horizon": "n30",
+      "native_frame_count": 31,
+      "notes": "N30 (31 frames). Smooth, continuous running/bounding progression across all 31 frames while preserving green grass, daylight lighting, dark foliage, and dog identity. Dog turns head forward (ord=0..3), red collar gradually fades while turquoise tag persists, paws alternate and lift into mid-air bounds (ord=18..26), and yellow flowers appear in the grass. Minor drawback: dog shrinks slightly in scale toward ord=27..30 while still facing forward.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 3.0433,
+        "anchor_final_l1_rgb": 16.5511,
+        "is_exact_static_zero_diff": false
+      },
+      "prompt_id": "dog_grass",
+      "role": "reference_n30",
+      "scores": {
+        "action_coherence": 3,
+        "artifacts_severity": 4,
+        "event_continuity": 3,
+        "frame_to_frame_discontinuities": 4,
+        "interaction_plausibility": 3,
+        "motion_activity": 3,
+        "relevant_property_retention": 4
+      }
+    },
+    {
+      "arm_tag": "arm_a",
+      "blind_code": "P1_SEQ_06",
+      "fps": 2.0,
+      "horizon": "n5",
+      "native_frame_count": 6,
+      "notes": "N5 (6 frames). Coherent running/bounding motion across all 6 frames, preserving green grass, daylight lighting, and dog identity. Dog turns head forward and red collar fades at ord=0->1, lifts front paws into a bound by ord=4..5, and shrinks slightly in frame at ord=5. Clean and artifact-free, with moderate step sizes between adjacent N5 frames.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 9.5795,
+        "anchor_final_l1_rgb": 11.9506,
+        "is_exact_static_zero_diff": false
+      },
+      "prompt_id": "dog_grass",
+      "role": "reference_n5",
+      "scores": {
+        "action_coherence": 3,
+        "artifacts_severity": 4,
+        "event_continuity": 3,
+        "frame_to_frame_discontinuities": 3,
+        "interaction_plausibility": 3,
+        "motion_activity": 3,
+        "relevant_property_retention": 4
+      }
+    },
+    {
+      "arm_tag": "arm_a",
+      "blind_code": "P2_SEQ_01",
+      "fps": 10.0,
+      "horizon": "n30",
+      "native_frame_count": 31,
+      "notes": "N30 (31 frames). Nearly static subject: the phoenix's wings, head, claws, and tail remain locked in virtually the same pose across all 31 frames. Only subtle atmospheric change occurs as warm glowing orange embers gradually brighten in the lower dark clouds from ord=0 to ord=30. Clean and smooth, but lacks genuine rising/flapping motion; Monet impressionist style is weak throughout.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 1.6943,
+        "anchor_final_l1_rgb": 17.5756,
+        "is_exact_static_zero_diff": false
+      },
+      "prompt_id": "phoenix_monet",
+      "role": "reference_n30",
+      "scores": {
+        "action_coherence": 1,
+        "artifacts_severity": 4,
+        "event_continuity": 2,
+        "frame_to_frame_discontinuities": 4,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 1,
+        "relevant_property_retention": 3
+      }
+    },
+    {
+      "arm_tag": "arm_b",
+      "blind_code": "P2_SEQ_02",
+      "fps": 10.0,
+      "horizon": "n30",
+      "native_frame_count": 31,
+      "notes": "N30 (31 frames). Severe semantic collapse. Teal sky shifts rapidly to heavy orange-brown glow (ord=1..3); phoenix twists with elongated legs and anatomy distortion (ord=4..8); vertical panel tiling lines appear (ord=8..10); by ord=11 the bird collapses completely into vertical-tiled sepia/orange portraits of a human woman (ord=11..30) with garbled spurious text in the bottom corners.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 9.8121,
+        "anchor_final_l1_rgb": 56.7764,
+        "is_exact_static_zero_diff": false
+      },
+      "prompt_id": "phoenix_monet",
+      "role": "explicit_negative_control_n30",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 0,
+        "event_continuity": 0,
+        "frame_to_frame_discontinuities": 1,
+        "interaction_plausibility": 0,
+        "motion_activity": 1,
+        "relevant_property_retention": 0
+      }
+    },
+    {
+      "arm_tag": "static_anchor",
+      "blind_code": "P2_SEQ_03",
+      "fps": 2.0,
+      "horizon": "n5",
+      "native_frame_count": 6,
+      "notes": "N5 (6 frames). Completely static/frozen across all 6 frames. The phoenix, cyan mist, stars, and dark clouds are visually identical from ord=0 to ord=5. Clean and artifact-free, with zero rising motion or atmospheric change.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 0.0,
+        "anchor_final_l1_rgb": 0.0,
+        "is_exact_static_zero_diff": true
+      },
+      "prompt_id": "phoenix_monet",
+      "role": "static_anchor_repeat_control_n5",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 4,
+        "event_continuity": 1,
+        "frame_to_frame_discontinuities": 4,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 0,
+        "relevant_property_retention": 3
+      }
+    },
+    {
+      "arm_tag": "arm_a",
+      "blind_code": "P2_SEQ_04",
+      "fps": 2.0,
+      "horizon": "n5",
+      "native_frame_count": 6,
+      "notes": "N5 (6 frames). Mostly static phoenix pose: wings and body stay nearly fixed across all 6 frames, with only a slight downward-left head/crest shift and subtle tail feather adjustment, accompanied by glowing orange embers blooming in the lower dark clouds from ord=2 to ord=5. Clean and smooth, but lacks genuine rising/flapping action.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 6.2284,
+        "anchor_final_l1_rgb": 16.0524,
+        "is_exact_static_zero_diff": false
+      },
+      "prompt_id": "phoenix_monet",
+      "role": "reference_n5",
+      "scores": {
+        "action_coherence": 1,
+        "artifacts_severity": 4,
+        "event_continuity": 2,
+        "frame_to_frame_discontinuities": 4,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 1,
+        "relevant_property_retention": 3
+      }
+    },
+    {
+      "arm_tag": "static_anchor",
+      "blind_code": "P2_SEQ_05",
+      "fps": 10.0,
+      "horizon": "n30",
+      "native_frame_count": 31,
+      "notes": "N30 (31 frames). Completely static/frozen across all 31 frames. The phoenix, cyan mist, stars, and lower clouds remain visually identical from ord=0 to ord=30. Clean and artifact-free, with zero motion.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 0.0,
+        "anchor_final_l1_rgb": 0.0,
+        "is_exact_static_zero_diff": true
+      },
+      "prompt_id": "phoenix_monet",
+      "role": "static_anchor_repeat_control_n30",
+      "scores": {
+        "action_coherence": 0,
+        "artifacts_severity": 4,
+        "event_continuity": 1,
+        "frame_to_frame_discontinuities": 4,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 0,
+        "relevant_property_retention": 3
+      }
+    },
+    {
+      "arm_tag": "arm_b",
+      "blind_code": "P2_SEQ_06",
+      "fps": 2.0,
+      "horizon": "n5",
+      "native_frame_count": 6,
+      "notes": "N5 (6 frames). Genuine rising and wing-spreading motion across the 6 frames: the phoenix opens its wings wider, shifts body/head orientation (facing right by ord=5), and surges upward in a glowing fiery aura. However, there is an abrupt palette/background jump at ord=0->1 (dark teal sky shifts to warm orange-brown fiery clouds), a noticeable pose/head-angle jump at ord=3->4->5, and warm orange saturation drift; looks like digital fantasy art rather than Monet impressionism.",
+      "pixel_telemetry": {
+        "adjacent_mean_l1_rgb": 16.9075,
+        "anchor_final_l1_rgb": 40.4518,
+        "is_exact_static_zero_diff": false
+      },
+      "prompt_id": "phoenix_monet",
+      "role": "dynamic_comparator_n5",
+      "scores": {
+        "action_coherence": 3,
+        "artifacts_severity": 3,
+        "event_continuity": 3,
+        "frame_to_frame_discontinuities": 2,
+        "interaction_plausibility": "N/A",
+        "motion_activity": 3,
+        "relevant_property_retention": 3
+      }
+    }
+  ],
+  "single_rater_no_consensus_claim": true
+}

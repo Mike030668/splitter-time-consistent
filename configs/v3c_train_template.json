@@ -1,0 +1,26 @@
+{
+  "schema": "splitter-tc-train-config-v1",
+  "model": {
+    "arch_variant": "v3c",
+    "latent_dim": 1280,
+    "d_model": 256,
+    "num_heads": 8,
+    "num_trajectory_layers": 2,
+    "history_cap": 16
+  },
+  "training": {
+    "updates": 1024,
+    "batch_size": 16,
+    "lr": 3e-05,
+    "loss": "smooth_l1",
+    "huber_beta": 0.05,
+    "dir_weight": 0.0,
+    "mag_weight": 0.0,
+    "mag_loss_mode": "none",
+    "eps": 1e-06,
+    "target_zero_threshold": 1e-06,
+    "seed": 42,
+    "device": "cuda",
+    "allow_cpu_fallback_for_training": false
+  }
+}

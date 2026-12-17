@@ -1,0 +1,238 @@
+{
+  "axis_scored_denominators": {
+    "anatomical_structural_plausibility": {
+      "na": 0,
+      "scored": 8
+    },
+    "interaction_plausibility": {
+      "na": 4,
+      "scored": 4
+    },
+    "motion_magnitude": {
+      "na": 0,
+      "scored": 8
+    },
+    "subject_identity_preservation": {
+      "na": 0,
+      "scored": 8
+    },
+    "temporal_coherence": {
+      "na": 0,
+      "scored": 8
+    },
+    "visual_artifact_severity": {
+      "na": 0,
+      "scored": 8
+    }
+  },
+  "blind_key_sha256": "8b7e355323261e5843245398bd659282ac2550e5c07ee475de9fc1983ebb98c5",
+  "blind_ratings_sha256": "03c56a85afed093ed5bb955d38bb8cf61404e31d8876e077e33cbad238988ec6",
+  "blinding_intact": true,
+  "generated_at_utc": "2026-12-16T09:27:42.322559+00:00",
+  "no_aggregate_score": true,
+  "schema": "stc-t061-unblinded-visual-eval-v1",
+  "separate_sparse_interaction_from_native_playback": true,
+  "single_rater_no_consensus_claim": true,
+  "task_related_motion_count": {
+    "sphere_interact_sparse6": 0,
+    "sphere_interact_total": 4,
+    "sphere_translate_native31": 0,
+    "sphere_translate_total": 4
+  },
+  "unblinded_ratings": [
+    {
+      "arm_tag": "ft_42",
+      "blind_code": "T1_SEQ_01",
+      "evaluation_mode": "native_31_frames",
+      "factual_notes": "Across all 31 native frames (f00-f30), the red glossy sphere remains fixed at the center of the frame with zero left-to-right translation. The only visible change is a smooth morphing of the upper-right specular highlight from a soft elongated oval (f00-f12) to a round spot (f17-f18) to a sharp rectangular reflection (f21-f30), accompanied by subtle tabletop brightness and rim-glow shifts.",
+      "failure_tags": [
+        "no_translation",
+        "lighting_drift"
+      ],
+      "fps": 10.0,
+      "motion_character": "shading_or_lighting_drift",
+      "native_frame_count": 31,
+      "scenario_id": "sphere_translate",
+      "scores": {
+        "anatomical_structural_plausibility": 5,
+        "interaction_plausibility": "N/A",
+        "motion_magnitude": 2,
+        "subject_identity_preservation": 5,
+        "temporal_coherence": 4,
+        "visual_artifact_severity": 5
+      },
+      "task_related_motion_observed": false
+    },
+    {
+      "arm_tag": "static_hold",
+      "blind_code": "T1_SEQ_02",
+      "evaluation_mode": "native_31_frames",
+      "factual_notes": "The sequence is completely static across all 31 native frames (f00-f30). Sphere position, size, specular highlight, tabletop shadow, and background show no perceptible change.",
+      "failure_tags": [
+        "no_translation",
+        "static_sequence"
+      ],
+      "fps": 10.0,
+      "motion_character": "static_frozen",
+      "native_frame_count": 31,
+      "scenario_id": "sphere_translate",
+      "scores": {
+        "anatomical_structural_plausibility": 5,
+        "interaction_plausibility": "N/A",
+        "motion_magnitude": 1,
+        "subject_identity_preservation": 5,
+        "temporal_coherence": 5,
+        "visual_artifact_severity": 5
+      },
+      "task_related_motion_observed": false
+    },
+    {
+      "arm_tag": "scratch_42",
+      "blind_code": "T1_SEQ_03",
+      "evaluation_mode": "native_31_frames",
+      "factual_notes": "The red sphere remains horizontally centered across all 31 native frames (f00-f30) with no left-to-right translation. Between f00 and ~f14 it shifts slightly upward in the frame with a subtle framing/scale adjustment and a brighter red foreground reflection on the tabletop, then holds nearly constant from f16 to f30.",
+      "failure_tags": [
+        "no_translation",
+        "camera_or_framing_drift",
+        "lighting_drift"
+      ],
+      "fps": 10.0,
+      "motion_character": "shape_or_scale_morph",
+      "native_frame_count": 31,
+      "scenario_id": "sphere_translate",
+      "scores": {
+        "anatomical_structural_plausibility": 5,
+        "interaction_plausibility": "N/A",
+        "motion_magnitude": 2,
+        "subject_identity_preservation": 5,
+        "temporal_coherence": 4,
+        "visual_artifact_severity": 5
+      },
+      "task_related_motion_observed": false
+    },
+    {
+      "arm_tag": "frozen_a42",
+      "blind_code": "T1_SEQ_04",
+      "evaluation_mode": "native_31_frames",
+      "factual_notes": "The red sphere stays horizontally centered across f00-f30 with zero left-to-right translation. After rising slightly from f00 to f06, it steadily shrinks in apparent size (or the camera pulls back) from f06 through f30 while a horizontal tabletop-edge band appears in the foreground around f10-f22.",
+      "failure_tags": [
+        "no_translation",
+        "scale_drift",
+        "background_shift"
+      ],
+      "fps": 10.0,
+      "motion_character": "shape_or_scale_morph",
+      "native_frame_count": 31,
+      "scenario_id": "sphere_translate",
+      "scores": {
+        "anatomical_structural_plausibility": 4,
+        "interaction_plausibility": "N/A",
+        "motion_magnitude": 3,
+        "subject_identity_preservation": 4,
+        "temporal_coherence": 4,
+        "visual_artifact_severity": 4
+      },
+      "task_related_motion_observed": false
+    },
+    {
+      "arm_tag": "scratch_42",
+      "blind_code": "T2_SEQ_01",
+      "evaluation_mode": "sparse_6_frames_only",
+      "factual_notes": "In these 6 sparse frames (o00, o06, o12, o18, o24, o30), the anchor is left-right inverted (yellow sphere on left, smaller blue sphere on right, already adjacent) and neither sphere translates toward the other. The blue sphere shrinks in place through o18 and then re-expands by o24-o30 while a sharp vertical dark corner appears in the blue background wall from o18 onward.",
+      "failure_tags": [
+        "left_right_inverted_anchor",
+        "no_translation",
+        "object_morph",
+        "background_shift"
+      ],
+      "fps": null,
+      "motion_character": "shape_or_scale_morph",
+      "native_frame_count": 6,
+      "scenario_id": "sphere_interact",
+      "scores": {
+        "anatomical_structural_plausibility": 3,
+        "interaction_plausibility": 2,
+        "motion_magnitude": 2,
+        "subject_identity_preservation": 4,
+        "temporal_coherence": 3,
+        "visual_artifact_severity": 4
+      },
+      "task_related_motion_observed": false
+    },
+    {
+      "arm_tag": "frozen_a42",
+      "blind_code": "T2_SEQ_02",
+      "evaluation_mode": "sparse_6_frames_only",
+      "factual_notes": "Across the 6 sparse frames (o00-o30), the left-right inverted yellow and blue spheres do not translate; instead, the blue sphere on the right inflates drastically from o00 to o12-o18 (becoming much larger than the yellow sphere and clipping the right border) before abruptly shrinking back down at o30. A sharp vertical background wall corner also flickers in at o06, disappears at o12-o18, and reappears at o24-o30.",
+      "failure_tags": [
+        "left_right_inverted_anchor",
+        "no_translation",
+        "object_morph",
+        "background_shift",
+        "temporal_discontinuity"
+      ],
+      "fps": null,
+      "motion_character": "shape_or_scale_morph",
+      "native_frame_count": 6,
+      "scenario_id": "sphere_interact",
+      "scores": {
+        "anatomical_structural_plausibility": 2,
+        "interaction_plausibility": 1,
+        "motion_magnitude": 3,
+        "subject_identity_preservation": 3,
+        "temporal_coherence": 2,
+        "visual_artifact_severity": 3
+      },
+      "task_related_motion_observed": false
+    },
+    {
+      "arm_tag": "static_hold",
+      "blind_code": "T2_SEQ_03",
+      "evaluation_mode": "sparse_6_frames_only",
+      "factual_notes": "All 6 sparse frames (o00, o06, o12, o18, o24, o30) are visually identical and completely static, retaining the left-right inverted layout (yellow sphere on left, blue sphere on right) with no motion or interaction.",
+      "failure_tags": [
+        "left_right_inverted_anchor",
+        "no_translation",
+        "static_sequence"
+      ],
+      "fps": null,
+      "motion_character": "static_frozen",
+      "native_frame_count": 6,
+      "scenario_id": "sphere_interact",
+      "scores": {
+        "anatomical_structural_plausibility": 5,
+        "interaction_plausibility": 1,
+        "motion_magnitude": 1,
+        "subject_identity_preservation": 5,
+        "temporal_coherence": 5,
+        "visual_artifact_severity": 5
+      },
+      "task_related_motion_observed": false
+    },
+    {
+      "arm_tag": "ft_42",
+      "blind_code": "T2_SEQ_04",
+      "evaluation_mode": "sparse_6_frames_only",
+      "factual_notes": "Across the 6 sparse frames (o00-o30) of the left-right inverted layout (yellow left, blue right), the blue sphere expands in place between o00 and o06 to roughly match the yellow sphere's diameter and then remains largely stationary through o30 without directional translation. A sharp vertical dark corner gradually materializes in the background wall across o12-o30.",
+      "failure_tags": [
+        "left_right_inverted_anchor",
+        "no_translation",
+        "object_morph",
+        "background_shift"
+      ],
+      "fps": null,
+      "motion_character": "shape_or_scale_morph",
+      "native_frame_count": 6,
+      "scenario_id": "sphere_interact",
+      "scores": {
+        "anatomical_structural_plausibility": 3,
+        "interaction_plausibility": 2,
+        "motion_magnitude": 2,
+        "subject_identity_preservation": 4,
+        "temporal_coherence": 3,
+        "visual_artifact_severity": 4
+      },
+      "task_related_motion_observed": false
+    }
+  ]
+}
