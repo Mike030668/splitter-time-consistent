@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, architecture, or empirical benchmarks, please cite this repository and the associated research lineage."
 title: "Splitter Time-Consistent (OFL / Splitter V3c): Decoder-Free Explicit Latent Increment Learning"
-version: "3.0.0"
-date-released: "2026-12-17"
+version: "3.0.2"
+date-released: "2026-12-18"
 license: "MIT"
 repository-code: "https://github.com/Mike030668/splitter-time-consistent"
 authors:

@@ -14,7 +14,7 @@ from splitter_tc.model import SplitterV3cModel
 from splitter_tc.rollout import rollout_v3c_n_steps, schedule_coords_5tuple
 from splitter_tc.s3p_loader import S3PTrainPublicLoader, SealedSplitViolationError
 
-__version__ = "3.0.0"
+__version__ = "3.0.2"
 
 __all__ = [
     "__version__",

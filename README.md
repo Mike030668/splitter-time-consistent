@@ -18,13 +18,13 @@
 
 ---
 
-## 2. Representative Visual Outcomes (Live Motion Preview + Compact Sheets — [Full 16-File Gallery](docs/visual_gallery.md))
+## 2. Representative Visual Outcomes (Live Motion Preview + Compact Sheets — [Full 20-File Gallery](docs/visual_gallery.md))
 
-To provide immediate motion visibility without loading all 9 heavy GIFs on the landing page, below is **one selected native `3100 ms` rollout from the publicly downloadable `scratch_42` checkpoint** (bounded-negative rigid-motion example) followed by **4 lightweight matched comparison sheets** across positive/tradeoff, disputed articulated motion, ambiguous rolling, and non-rigid re-painting outcomes. All **9 native GIFs + 7 sheets** (pinned `kandinsky-community/kandinsky-2-2-prior` @ `9fc51ad5732afc5d031724219d22e6c42179c5a8`, `kandinsky-community/kandinsky-2-2-decoder` @ `9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3`) are in [`docs/visual_gallery.md`](docs/visual_gallery.md).
+To provide immediate motion visibility without loading all 13 heavy GIFs on the landing page, below is **one selected native `3100 ms` rollout from the publicly downloadable `scratch_42` checkpoint** (bounded-negative rigid-motion example) followed by **4 lightweight matched comparison sheets** across positive/tradeoff, disputed articulated motion, ambiguous rolling, and non-rigid re-painting outcomes. All **13 native GIFs + 7 sheets** (including public `scratch_42` vs `Static/Hold` sphere controls; pinned `kandinsky-community/kandinsky-2-2-prior` @ `9fc51ad5732afc5d031724219d22e6c42179c5a8`, `kandinsky-community/kandinsky-2-2-decoder` @ `9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3`) are in [`docs/visual_gallery.md`](docs/visual_gallery.md).
 
 | Live Native Motion Preview (`scratch_42` PUBLIC, `N30 = 31f`, `10 fps`) | Scientific Reading & Direct Links |
 | :---: | --- |
-| ![T061-B colored_cube scratch_42 native GIF](media/demos/t061_b_colored_cube_scratch_42_n30.gif) | **`T061-B` `colored_cube` (`scratch_42` Apache-2.0, `alpha=1.0`, `seed=8599`):** Visible pixel change (`3/3` arms) with **`0/3` rigid 3D motion** — outer cube silhouette/edges stay fixed while the yellow face re-paints red (omitted red top face in Prior anchor disclosed).<br>- [Open Full 16-File Native GIF Gallery](docs/visual_gallery.md)<br>- [Download `scratch_42` on Hugging Face](https://huggingface.co/Mike030668/splitter-time-consistent)<br>- [Browse `Splitter3D-Physics` (`TRAIN320`) Raw MP4s on Hugging Face](https://huggingface.co/datasets/Mike030668/splitter3d-physics) |
+| ![T061-B colored_cube scratch_42 native GIF](media/demos/t061_b_colored_cube_scratch_42_n30.gif) | **`T061-B` `colored_cube` (`scratch_42` Apache-2.0, `alpha=1.0`, `seed=8599`):** Visible pixel change (`3/3` arms) with **`0/3` rigid 3D motion** — outer cube silhouette/edges stay fixed while the yellow face re-paints red (omitted red top face in Prior anchor disclosed).<br>- [Open Full 20-File Native GIF Gallery](docs/visual_gallery.md)<br>- [Download `scratch_42` on Hugging Face](https://huggingface.co/Mike030668/splitter-time-consistent)<br>- [Browse `Splitter3D-Physics` (`TRAIN320`) Raw MP4s on Hugging Face](https://huggingface.co/datasets/Mike030668/splitter3d-physics) |
 
 | Regime & Matched Preview (`PNG`) | Outcome Summary (Never Pooled Across Rubrics) |
 | :---: | --- |
