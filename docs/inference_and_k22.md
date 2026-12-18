@@ -1,6 +1,6 @@
 # Inference Pipeline, Closed-Loop Rollout, and Kandinsky 2.2 Integration
 
-![D04 Standard vs Modified K22 Pipeline](diagrams/D04_standard_vs_modified_k22_pipeline.svg)
+![D04 Standard vs Modified K22 Pipeline](diagrams/D04_standard_vs_modified_k22_pipeline.png)
 
 ## 1. Four-Stage Operator Field Learning (OFL) Inference Pipeline
 
@@ -15,7 +15,7 @@ Unlike standard Kandinsky 2.2 text-to-image generation (which maps a prompt to a
 
 ## 2. Anchor-Preserving History Cap (`history_cap = 16`)
 
-![D05 Closed-Loop Rollout and History Cap](diagrams/D05_recursive_rollout_and_history_cap.svg)
+![D05 Closed-Loop Rollout and History Cap](diagrams/D05_recursive_rollout_and_history_cap.png)
 
 During closed-loop rollout, `src/splitter_tc/rollout.py` (`rollout_v3c_n_steps`, `schedule_coords_5tuple`, and internal helper `_append_capped_history`) maintains a causal history buffer $H_k$ with maximum length `16`:
 - For steps $k = 0 \dots 14$ ($L \le 16$): all states $[z_0, z_1, \dots, z_k]$ are retained.

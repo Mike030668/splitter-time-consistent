@@ -1,6 +1,6 @@
 # Decoder-Free Training, Exact Objectives, and Controlled-Motion Adaptation
 
-![D03 Teacher-Forced Training and Gradients](diagrams/D03_teacher_forced_training_and_gradients.svg)
+![D03 Teacher-Forced Training and Gradients](diagrams/D03_teacher_forced_training_and_gradients.png)
 
 ## 1. Core Training Paradigm (Zero Decoder Calls)
 

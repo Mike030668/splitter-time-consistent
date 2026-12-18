@@ -3,8 +3,8 @@
 - **Original Execution Date:** 2026-12-15 | **Additive Documentary Closure Date:** 2026-12-15
 - **Accepted DS Status:** **`GAIN_BOUNDED_ACCEPTED / T059_DOCUMENTARY_CLOSURE_ACCEPTED`** (bounded single-seed `seed=42`, `2` historical prompts, `Arm A` `u4096` frozen checkpoint)
 - **Closure & Provenance Separation:**
-  - *Original V1 Execution Artifacts (preserved untouched):* `evidence_summaries/t059_gain_cpu_metrics_summary.csv`, `evidence_summaries/t059_gain_per_step_trajectory_metrics.csv`, `evidence_summaries/t059_gain_visual_blind_ratings_unblinded.csv`, `figures_rendered/T059-GAIN-F01.{svg,png}` (**superseded** by `T059-GAIN-F01B`).
-  - *Additive Documentary Closure Artifacts (canonical):* `evidence_summaries/STC_T059_GAIN_ADDITIVE_CLOSURE_RECEIPT_20261215.md`, `evidence_summaries/t059_gain_matched_2prompt_e_common_v1.{csv,json}`, `figures_rendered/T059-GAIN-F01B.{svg,png}` (**canonical corrected figure**).
+  - *Original V1 Execution Artifacts (preserved untouched):* `evidence_summaries/t059_gain_cpu_metrics_summary.csv`, `evidence_summaries/t059_gain_per_step_trajectory_metrics.csv`, `evidence_summaries/t059_gain_visual_blind_ratings_unblinded.csv`, `figures_rendered/T059-GAIN-F01.png` (**superseded** by `T059-GAIN-F01B`).
+  - *Additive Documentary Closure Artifacts (canonical):* `evidence_summaries/STC_T059_GAIN_ADDITIVE_CLOSURE_RECEIPT_20261215.md`, `evidence_summaries/t059_gain_matched_2prompt_e_common_v1.{csv,json}`, `figures_rendered/T059-GAIN-F01B.png` (**canonical corrected figure**).
 
 ## 1. Phase 1 CPU Diagnostics (`64/64` Forwards, All `6/6` Exact Original DS Gates PASS)
 

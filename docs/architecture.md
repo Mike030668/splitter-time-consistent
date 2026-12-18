@@ -1,6 +1,6 @@
 # `Splitter V3c` Architecture and Tensor Dimensions
 
-![D02 Splitter V3c Architecture](diagrams/D02_splitter_v3c_architecture.svg)
+![D02 Splitter V3c Architecture](diagrams/D02_splitter_v3c_architecture.png)
 
 ## 1. Exact Model Specification (`d_model=256`, `6,288,129` Parameters, 80-Key State Dict)
 
@@ -34,15 +34,15 @@ The installable module `src/splitter_tc/model.py` (`SplitterV3cModel`) implement
 4. **Capped Causal History Encoder (`state_proj`, `delta_proj`, `accel_proj`, `progress_embed`, `trajectory_blocks`):**
    - Takes `H_t [B, L, 1280]` ($L \le 16$) and progress coordinates `p_H [B, L]`.
    - Computes **raw first differences** ($\Delta H_i = H_i - H_{i-1}$) and **raw second differences** ($\Delta^2 H_i = \Delta H_i - \Delta H_{i-1}$) along the discrete history axis — these are **unnormalized finite differences, NOT divided by step size $\Delta p$ or physical time** (do not interpret them as physical velocity or acceleration; the internal parameter name `accel_proj` is preserved strictly for 80-key checkpoint ABI compatibility).
-   - Adds dyadic `ScalarFourierEmbedding(p_H)` and passes `[B, L, 256]` through 2 `ConditionalCausalBlock` layers (causal self-attention + FiLM modulation from `step_ctx` + residual MLP) to extract `hist_ctx [B, 256]`.
-5. **Text Cross-Attention (`text_proj`, `text_cross_attn`, `text_film`):**
-   - Projects `text_h [B, 77, 1280]` $\to$ `[B, 77, 256]` (masked by `text_mask [B, 77]`).
-   - Queries with `cur_emb + step_ctx` via 8-head cross-attention, followed by `step_ctx`-conditioned FiLM and LayerNorm $\to$ `text_ctx [B, 256]`.
+   - Adds dyadic `ScalarFourierEmbedding(p_H)` and passes `[B, L, 256]` through 2 stacked `ConditionalCausalBlock` layers (`norm1 -> film_attn(step) -> 8-head causal MHA` with triangular causal mask and `key_padding_mask` `-> residual -> norm2 -> film_ffn(step) -> FFN -> residual`), extracts the last valid token (`_last_valid_token`), and applies `traj_film(step)` $\to$ `traj_ctx [B, 256]`.
+5. **Text Cross-Attention (`text_proj`, `text_norm`, `semantic_query_norm`, `semantic_attn`, `sem_film`):**
+   - Projects `text_h [B, 77, 1280]` $\to$ `text_proj` $\to$ `text_norm` (`[B, 77, 256]`, applied **before** attention as `K, V`; masked by `text_valid_mask [B, 77]`).
+   - Queries with `Q = semantic_query_norm(current_h + step)` (`[B, 1, 256]`) via 8-head `semantic_attn`, followed by `sem_film(step)` $\to$ `sem_ctx [B, 256]` (**no** separate post-cross-attention LayerNorm exists in source; an all-invalid `text_valid_mask` zeroes `sem_ctx` via `torch.where`).
 
 ### Fusion and Output Heads
-- The five 256-dim streams are concatenated to `[B, 1280]` and passed through `fusion` + residual `writer_mlp` $\to$ `writer_state [B, 256]`.
-- **Active Head (`local_direction_head`):** `Linear(256, 1280)` produces rate `v_t [B, 1280]`, scaled explicitly by `h = c5[:, 0:1]` to yield `delta_local = h * v_t`.
-- **Inactive Heads (dashed in `D02`):** `anchor_direction_head` (`Linear(256, 1280)`) and `hybrid_gate` (`Linear(256, 1)`) total `329,217` parameters, exist solely for `T032` state-dict compatibility, and are **unused and untrained** in all canonical `mode="local"` runs.
+- The five 256-dim streams (`current_h`, `anchor_h`, `traj_ctx`, `sem_ctx`, `step`) are concatenated to `[B, 1280]` and passed through `fusion` (`1280 -> 512 -> GELU -> Dropout -> 256 -> LayerNorm`) + Pre-LN residual `writer` (`fused + writer(writer_norm(fused))`) $\to$ `writer_state [B, 256]`.
+- **Active Head (`local_direction_head`):** `Linear(256, 1280)` produces an **unconstrained linear local rate** `r_t [B, 1280]` (with respect to normalized progress $p \in [0, 1]$, **not** unit-normalized), scaled explicitly by `h = c5[:, 0:1]` to yield `delta_local = h * r_t`, followed by a separate state update `pred_local = current + delta_local`.
+- **Inactive Heads (dashed in `D02`):** `anchor_direction_head` (`Linear(256, 1280)`) and `hybrid_gate` (`Linear(256, 1)`) total `329,217` parameters, exist solely for `T032` 80-key state-dict compatibility, may be evaluated inside `forward()`, and are **unused and untrained** for loss and prediction in all canonical `mode="local"` runs.
 
 ## 3. Weight Serialization (`safetensors`)
 

@@ -1,6 +1,6 @@
 # Mathematical Formulation and Representation Firewall
 
-![D01 Historical vs V3 Output](diagrams/D01_historical_vs_v3_output.svg)
+![D01 Historical vs V3 Output](diagrams/D01_historical_vs_v3_output.png)
 
 ## 1. Explicit Step-Scaled Local Increment Formulation
 

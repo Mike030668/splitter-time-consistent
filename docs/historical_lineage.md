@@ -16,5 +16,5 @@ This repository continues a three-stage independent research program investigati
 
 ## 2. Provenance Discipline
 
-- **No Matched Comparative Superiority Claim:** Because Article 2 (`Rotation_T2I_to_T2V`) and Article 3 (`Splitter V3c`) were evaluated under different training corpora, splits, and experimental protocols, this repository documents the architectural evolution as **provenance lineage only** (`D01_historical_vs_v3_output.svg`) — **not** as a matched head-to-head quantitative superiority claim over the historical codebase.
+- **No Matched Comparative Superiority Claim:** Because Article 2 (`Rotation_T2I_to_T2V`) and Article 3 (`Splitter V3c`) were evaluated under different training corpora, splits, and experimental protocols, this repository documents the architectural evolution as **provenance lineage only** (`D01_historical_vs_v3_output.png`) — **not** as a matched head-to-head quantitative superiority claim over the historical codebase.
 - **Legacy Provenance Records:** Sanitized historical provenance notes from Publication Candidate V1/V2 are preserved in `legacy_provenance/`.

@@ -97,8 +97,9 @@ class SplitterV3cModel(nn.Module):
 
     Exact 80-key state-dict parity with `frozen_sources/stc_stage_a_t032_v3_ladder_core_v1.py`.
     In the canonical Article 3 (`T053`–`T061-B`) regime (`mode="local"`):
-      - `local_direction_head` predicts normalized rate `v`, scaled by `h = transition[:, 0:1]`
-        so `delta_local = h * v` and `pred_local = current + delta_local`.
+      - `local_direction_head` predicts unconstrained local rate `v` (w.r.t. normalized progress
+        `p in [0, 1]`, not unit-normalized), scaled by `h = transition[:, 0:1]` so
+        `delta_local = h * v` and `pred_local = current + delta_local`.
       - `anchor_direction_head` and `hybrid_gate` are present in the 80-key ABI for ladder
         compatibility, but are INACTIVE (untrained) in all canonical local-only runs.
     """
